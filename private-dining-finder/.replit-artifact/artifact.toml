@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Private Dining Finder"
+description = "A research and recommendation tool for private dining venues. Event planners enter their requirements (location, headcount, format, commute budget) or take a voice call with an AI agent that fills requirements live. The dashboard shows a real-time transcript alongside ranked venue cards with commute chips, trust pills, and one-click detail views. Primary CTAs are 'Request a hold' and 'Send inquiry' — never 'Book'."
+version = "1.0.0"
+id = "artifacts/private-dining-finder"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25469
+
+[services.development]
+run = "pnpm --filter @workspace/private-dining-finder run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/private-dining-finder", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/private-dining-finder/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25469"
+BASE_PATH = "/"

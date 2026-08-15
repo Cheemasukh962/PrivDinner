@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Private Dining Finder
 
-## Getting Started
+Research-and-recommendation tool for corporate private dining (30–200 people). It does **not** book rooms. Every capacity and price is a **claim with provenance**: `verified`, `likely`, or `unverified / needs a call`.
 
-First, run the development server:
+Built for the Nowadays / YC challenge. Stack: Next.js, Tailwind, optional Supabase.
+
+## Run it
 
 ```bash
+cp .env.example .env.local
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Scenario chips on Home hit `POST /api/search`
+- Live dashboard: `/live/demo` (Expo dinner replay — no phone required)
+- Venue click-through shows both sides of a conflict and never invents `$$$`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Voice (Deepgram / Retell) is **Phase 3**. A Deepgram key in `.env.local` enables `GET /api/deepgram/token` only. The dashboard works on replay until PSTN is wired. Do not commit `.env.local`.
 
-## Learn More
+## What the ranking must prove
 
-To learn more about Next.js, take a look at the following resources:
+| Scenario | Expected top |
+|---|---|
+| Times Square · 50 seated · 20 min | Bond 45 / Blue Fin / Del Frisco’s / Gallaghers. Dos Caminos ruled out (plated max 30). Sardi’s / Ruth’s Chris / Casa Nonna shown as **closed**. |
+| Salesforce Tower · 30 seated · 15 min | FiDi rooms (Perbacco, EPIC, Boulevard…). Dogpatch is outside the walk. |
+| Waikiki · 200 reception · 15 min walk | Hilton / Prince / Halekulani. Hale Koa **eligibility-blocked**. Village Green 250 vs 150 is on the Hilton venue page. |
+| Expo dinner · 30 · 560 20th St | **Ungrafted Mezzanine**, **Piccino Norietta**, Third Rail flagged needs-a-call. |
+| Expo afterparty · 200 · same pin | **Pier 70 / Building 12 / Midway**. Ranking flips. |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run verify
+npm run validate
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Copy rules
 
-## Deploy on Vercel
+- Inquiry, hold, written quote — never “booked”
+- Missing price → “Needs a call”
+- Show both numbers when sources disagree
+- Walking is the default and is always disclosed
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Layout
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `data/` — researched catalog (NYC, SF / Expo, Waikiki)
+- `lib/` — trust, commute, ranking, inquiry
+- `app/api/` — contract routes in `CONTRACT.md`
+- `app/` — Home, Results, Venue, Live dashboard
+- `private-dining-finder/` — earlier Vite mock (stubs, wrong geography). The Next app is the product.
+
+## Trust in one line
+
+The core object is not a venue. It is a claim. Phone confirmation wins. A venue that disagrees with itself can never become `verified` except by a call.
