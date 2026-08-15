@@ -35,6 +35,9 @@ yarn-error.log*
 !.env.example
 !.env.local.example
 
+# local research scratch
+walkcalc.py
+
 # vercel
 .vercel
 
