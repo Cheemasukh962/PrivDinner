@@ -1,5 +1,7 @@
-# Private Dining Finder
+# Private Dining Finder(IT TALKS BACK TO YOU)
 #**IT WORKS LETS GO TALK TO IT HERE: priv-dinner.vercel.app**
+
+
 Research-and-recommendation tool for corporate private dining (30–200 people). It finds rooms, ranks them with provenance, and can request a **hold + written quote**. It does **not** book rooms. Never treat a result, voice line, or email as a reservation.
 
 Built for the Nowadays / YC challenge.
