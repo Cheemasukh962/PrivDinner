@@ -7,28 +7,28 @@ todos:
     status: completed
   - id: p1-heavy-seed
     content: "PHASE 1 HEAVY (other agent): ingest GGRA + seed Expo/NYC/Waikiki + validation script. Owns data/, scripts/, supabase/seed.sql only."
-    status: pending
+    status: completed
   - id: p1-small-domain
     content: "PHASE 1 SMALL (this agent, parallel): lib/trust.ts, format.ts, commute.ts, ranking.ts, inquiry.ts, scenarios.ts. Owns lib/ only. No seed files."
-    status: pending
+    status: completed
   - id: p1-merge
     content: "PHASE 1 MERGE: combine seed + domain, run validation, confirm types still match schema."
-    status: pending
+    status: completed
   - id: p2-heavy-search
     content: "PHASE 2 HEAVY (other agent): POST /api/search, GET /api/venues/[id], POST /api/compare, POST /api/inquiry, POST /api/geocode; curl-verify all four scenarios including Expo 30-vs-200 flip. Owns app/api/search, venues, compare, inquiry, geocode."
-    status: pending
+    status: completed
   - id: p2-small-voice-contract
     content: "PHASE 2 SMALL (this agent, parallel): GET /api/deepgram/token, GET /api/agent/config, tool stubs, dashboard Realtime contract. Owns app/api/deepgram, app/api/agent, lib/dashboard.ts."
-    status: pending
+    status: completed
   - id: p2-merge
     content: "PHASE 2 MERGE: wire agent tools to real search, confirm frontend can render ranked results."
-    status: pending
+    status: completed
   - id: p3-heavy-calls
     content: "PHASE 3 HEAVY (other agent): sessions state machine, POST /api/calls/intake|verify|relay, Retell webhook. Owns app/api/calls and app/api/webhooks."
     status: pending
   - id: p3-small-extract-readme
     content: "PHASE 3 SMALL (this agent, parallel): extract + replay mode + README. Owns app/api/calls/[id]/extract, fixtures/replay, README.md."
-    status: pending
+    status: completed
   - id: p3-merge
     content: "PHASE 3 MERGE: end-to-end concierge demo on one phone, then freeze for Expo."
     status: pending

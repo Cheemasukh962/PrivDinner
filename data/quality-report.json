@@ -1,0 +1,14 @@
+{
+  "venue_count": 65,
+  "space_count": 104,
+  "claim_count": 65,
+  "closed_count": 5,
+  "unresolved_address_count": 3,
+  "flags": [
+    {
+      "id": "s-cp-buyout",
+      "rule": "buyout_lt_largest_room",
+      "detail": "buyout 95 < The Salon 100"
+    }
+  ]
+}
