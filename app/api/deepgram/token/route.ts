@@ -16,30 +16,30 @@ export async function GET() {
         Authorization: `Token ${key}`,
         "Content-Type": "application/json",
       },
-      body: JSON.stringify({ ttl_seconds: 60 }),
+      body: JSON.stringify({ ttl: 300, ttl_seconds: 300 }),
     });
-    if (!res.ok) {
+    const json = (await res.json()) as { access_token?: string; expires_in?: number; err_msg?: string };
+    if (!res.ok || !json.access_token) {
       return NextResponse.json(
         {
           configured: true,
           live: false,
-          note: "Deepgram key is present. Token grant failed — voice wiring is Phase 3. Search works without it.",
+          note: json.err_msg ?? "Deepgram token grant failed. Voice Agent needs a valid key.",
         },
         { status: 200 },
       );
     }
-    const json = (await res.json()) as { access_token?: string; expires_in?: number };
     return NextResponse.json({
       configured: true,
       live: true,
       access_token: json.access_token,
-      expires_in: json.expires_in ?? 60,
+      expires_in: json.expires_in ?? 300,
     });
   } catch {
     return NextResponse.json({
       configured: true,
       live: false,
-      note: "Deepgram unreachable. Voice is Phase 3.",
+      note: "Deepgram unreachable.",
     });
   }
 }

@@ -273,7 +273,11 @@ export type Session = {
   status: SessionStatus;
   planner_phone: string | null;
   venue_phone: string | null;
-  brief: Partial<SearchRequest> & { chosen_space_id?: string };
+  brief: Partial<SearchRequest> & {
+    chosen_space_id?: string;
+    planner_email?: string;
+    planner_name?: string;
+  };
   chosen_space_id: string | null;
   created_at: string;
   updated_at: string;
@@ -308,8 +312,11 @@ export type AgentEvent = {
 
 export type StartCallRequest = {
   session_id?: string;
-  to_phone: string;
+  to_phone?: string;
   planner_phone?: string;
+  live_voice?: boolean;
+  replay?: boolean;
+  brief?: Partial<SearchRequest> & { chosen_space_id?: string };
 };
 
 export type StartCallResponse = {

@@ -3,9 +3,13 @@ import { trustLabel } from "@/lib/format";
 import { cn } from "@/lib/cn";
 
 export function trustClass(level: TrustLevel | string | null | undefined) {
-  if (level === "verified") return "bg-emerald-50 text-emerald-700 border-emerald-200";
-  if (level === "likely") return "bg-amber-50 text-amber-700 border-amber-200";
-  return "bg-red-50 text-red-700 border-red-200 border-dashed";
+  if (level === "verified") {
+    return "bg-[var(--trust-verified-bg)] text-trust-verified border-[var(--trust-verified-border)]";
+  }
+  if (level === "likely") {
+    return "bg-[var(--trust-likely-bg)] text-trust-likely border-[var(--trust-likely-border)]";
+  }
+  return "bg-[var(--trust-call-bg)] text-trust-call border-[var(--trust-call-border)] border-dashed";
 }
 
 export function TrustPill({

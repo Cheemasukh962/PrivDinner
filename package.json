@@ -8,9 +8,12 @@
     "start": "next start",
     "lint": "eslint",
     "validate": "npx tsx scripts/validate-catalog.ts",
-    "verify": "npx tsx scripts/verify-scenarios.ts"
+    "verify": "npx tsx scripts/verify-scenarios.ts",
+    "ingest-ggra": "npx tsx scripts/parse-ggra.ts && npx tsx scripts/geocode-ggra.ts"
   },
   "dependencies": {
+    "@deepgram/agents": "^0.1.1",
+    "@deepgram/react": "^0.1.0",
     "@supabase/supabase-js": "^2.112.3",
     "next": "16.3.1",
     "react": "19.2.8",

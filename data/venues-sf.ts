@@ -1,4 +1,4 @@
-import { capClaim, room, sf, venue } from "./builders";
+import { capClaim, room, sf } from "./builders";
 import type { Claim, Space, Venue } from "@/lib/types";
 
 const venues: Venue[] = [
@@ -61,31 +61,6 @@ const venues: Venue[] = [
   sf("v-fwtK", "Flour + Water Test Kitchen", "714 Davis St, San Francisco, CA 94111", 37.7968, -122.4012, {
     neighborhood: "Jackson Square",
     notes: "Test Kitchen seats 10.",
-  }),
-  venue({
-    id: "v-ggra-flores",
-    name: "Flores",
-    city: "San Francisco",
-    region: "CA",
-    address_trust: "unresolved",
-    neighborhood: null,
-    notes: "GGRA name only — geocode ambiguous, excluded from geo-filtered search.",
-  }),
-  venue({
-    id: "v-ggra-copra",
-    name: "Copra",
-    city: "San Francisco",
-    region: "CA",
-    address_trust: "unresolved",
-    notes: "GGRA name only — geocode ambiguous.",
-  }),
-  venue({
-    id: "v-ggra-wilder",
-    name: "Wilder",
-    city: "San Francisco",
-    region: "CA",
-    address_trust: "unresolved",
-    notes: "GGRA name only — geocode ambiguous.",
   }),
 ];
 

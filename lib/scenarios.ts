@@ -84,6 +84,10 @@ export function resolveRequest(input: Partial<SearchRequest>): SearchRequest {
       ...input,
       origin: { ...preset.origin, ...input.origin },
       scenario_id: input.scenario_id,
+      mode: input.mode ?? preset.mode,
+      format: input.format ?? preset.format,
+      headcount: input.headcount ?? preset.headcount,
+      max_commute_minutes: input.max_commute_minutes ?? preset.max_commute_minutes,
     };
   }
   return {

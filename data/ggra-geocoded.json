@@ -1,0 +1,2863 @@
+{
+  "retrieved_at": "2026-08-14",
+  "source": "https://ggra.org/private-dining-guide/",
+  "count": 131,
+  "unresolved": 45,
+  "venues": [
+    {
+      "name": "25 Lusk",
+      "website_url": "https://www.25lusk.com/wp-content/uploads/2022/09/25Lusk_EventBrochure_Website.pdf",
+      "events_email": "events@25lusk.com",
+      "events_phone": null,
+      "capacity_raw": "Private Dining Room – 35 guests seated or 40 standing // Ogden Room – 16 guests seated // Lower Level Lounge – 80 seated or 250 standing",
+      "rooms": [
+        {
+          "name": "Private Dining Room",
+          "seated": 35,
+          "standing": 40,
+          "raw": "Private Dining Room – 35 guests seated or 40 standing",
+          "privacy": "private"
+        },
+        {
+          "name": "Ogden Room",
+          "seated": 16,
+          "standing": null,
+          "raw": "Ogden Room – 16 guests seated",
+          "privacy": "private"
+        },
+        {
+          "name": "Lower Level Lounge",
+          "seated": 80,
+          "standing": 250,
+          "raw": "Lower Level Lounge – 80 seated or 250 standing",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7785088,
+      "lng": -122.3943483,
+      "address": "25, Lusk Street, Mission Bay, San Francisco, California, 94017, United States",
+      "address_trust": "likely",
+      "label": "25, Lusk Street, Mission Bay, San Francisco, California, 94017, United States"
+    },
+    {
+      "name": "54 Mint",
+      "website_url": "https://www.54mint.com/",
+      "events_email": "events@54mint.com",
+      "events_phone": null,
+      "capacity_raw": "Full indoor buy-out 85 seated or 120 standing; Semi-private main dining room + bar area 45 seated, 75 standing Semi-private wine cellar 40 seated, 45 standing ( lower cellar 15 seated, upper cellar 25 seated) Outdoor 60 seated, 100 standing",
+      "rooms": [
+        {
+          "name": "Full indoor buy-out",
+          "seated": 85,
+          "standing": 120,
+          "raw": "Full indoor buy-out 85 seated or 120 standing",
+          "privacy": "private"
+        },
+        {
+          "name": "Semi-private main dining room + bar area",
+          "seated": 45,
+          "standing": 75,
+          "raw": "Semi-private main dining room + bar area 45 seated, 75 standing Semi-private wine cellar 40 seated, 45 standing ( lower cellar 15 seated, upper cellar 25 seated) Outdoor 60 seated, 100 standing",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": 37.782665,
+      "lng": -122.4079914,
+      "address": "54 Mint, 16, Mint Plaza, Tenderloin, South of Market, San Francisco, California, 94103, United States",
+      "address_trust": "likely",
+      "label": "54 Mint, 16, Mint Plaza, Tenderloin, South of Market, San Francisco, California, 94103, United States"
+    },
+    {
+      "name": "Acquerello",
+      "website_url": "https://www.acquerellosf.com/privatedining",
+      "events_email": "privatedining@acquerellosf.com",
+      "events_phone": null,
+      "capacity_raw": "4-8 in Wine Room 9-16 in Gold Room Up to 50 for full restaurant buyout",
+      "rooms": [
+        {
+          "name": "in Wine Room 9",
+          "seated": 16,
+          "standing": null,
+          "raw": "4-8 in Wine Room 9-16 in Gold Room Up to 50 for full restaurant buyout",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Alexander's Steakhouse SF",
+      "website_url": "https://alexanderssteakhousesf.com/privatedining/",
+      "events_email": "brianajavar@alexanderssteakhouse.com",
+      "events_phone": null,
+      "capacity_raw": "The Mezzanine (20), The Wine Library (32 ), The Board Room (20)",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 20,
+          "standing": null,
+          "raw": "The Mezzanine (20), The Wine Library (32 ), The Board Room (20)",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7793083,
+      "lng": -122.3957098,
+      "address": "Alexander’s Steakhouse, 448, Brannan Street, South Beach, Mission Bay, South of Market, San Francisco, California, 94107, United States",
+      "address_trust": "likely",
+      "label": "Alexander’s Steakhouse, 448, Brannan Street, South Beach, Mission Bay, South of Market, San Francisco, California, 94107, United States"
+    },
+    {
+      "name": "Alexander's Steakhouse Cupertino",
+      "website_url": "https://alexanderssteakhouse.com/cupertino/privatedining/",
+      "events_email": "irnegonzalez@alexanderssteakhouse.com",
+      "events_phone": null,
+      "capacity_raw": "Hamilton Room 20. Great Room 30. Wine Libraries 1 & 2 30 each or combined for up to 60.",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 20,
+          "standing": null,
+          "raw": "Hamilton Room 20. Great Room 30. Wine Libraries 1 & 2 30 each or combined for up to 60.",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "Outside SF bbox (name)"
+    },
+    {
+      "name": "AsiaSF",
+      "website_url": "https://sf.asiasf.com/",
+      "events_email": "aaron@asiasf.com",
+      "events_phone": null,
+      "capacity_raw": "130",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 130,
+          "standing": null,
+          "raw": "130",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7750033,
+      "lng": -122.4129676,
+      "address": "AsiaSF, 201, 9th Street, West SoMa, Civic Center, South of Market, San Francisco, California, 94103, United States",
+      "address_trust": "likely",
+      "label": "AsiaSF, 201, 9th Street, West SoMa, Civic Center, South of Market, San Francisco, California, 94103, United States"
+    },
+    {
+      "name": "Astra at The St. Regis San Francisco",
+      "website_url": "https://www.marriott.com/en-us/hotels/sfoxr-the-st-regis-san-francisco/dining/",
+      "events_email": "edgar.monsivais@stregis.com",
+      "events_phone": null,
+      "capacity_raw": "30",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 30,
+          "standing": null,
+          "raw": "30",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "B Star Bar",
+      "website_url": "https://www.bstarbar.com/",
+      "events_email": "eventsatbstar@gmail.com",
+      "events_phone": null,
+      "capacity_raw": "Full restaurant buy-out 70 seated or 80 standing; Garden Patio (enclosed private dining room) 35 seated, 40 standing.",
+      "rooms": [
+        {
+          "name": "Full restaurant buy-out",
+          "seated": 70,
+          "standing": 80,
+          "raw": "Full restaurant buy-out 70 seated or 80 standing",
+          "privacy": "buyout"
+        },
+        {
+          "name": "Garden Patio (enclosed private dining room)",
+          "seated": 35,
+          "standing": 40,
+          "raw": "Garden Patio (enclosed private dining room) 35 seated, 40 standing.",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": 37.7830042,
+      "lng": -122.4606791,
+      "address": "B Star, 127, Clement Street, Jordan Park, Inner Richmond, Richmond District, San Francisco, California, 94118, United States",
+      "address_trust": "likely",
+      "label": "B Star, 127, Clement Street, Jordan Park, Inner Richmond, Richmond District, San Francisco, California, 94118, United States"
+    },
+    {
+      "name": "B-Side",
+      "website_url": "https://www.b-sidesf.com/privateevents",
+      "events_email": "events@b-sidesf.com",
+      "events_phone": null,
+      "capacity_raw": "50",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 50,
+          "standing": null,
+          "raw": "50",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7762192,
+      "lng": -122.4216327,
+      "address": "B-Side, 201, Franklin Street, Hayes Valley, Tenderloin, Mission, San Francisco, California, 94102, United States",
+      "address_trust": "likely",
+      "label": "B-Side, 201, Franklin Street, Hayes Valley, Tenderloin, Mission, San Francisco, California, 94102, United States"
+    },
+    {
+      "name": "BAIA",
+      "website_url": "https://www.baiasf.com/events",
+      "events_email": "events@baiasf.com",
+      "events_phone": null,
+      "capacity_raw": "12ppl in PDR, Full buyouts up to 150ppl, partial buyouts and a semi-private space accommodating up to 34ppl",
+      "rooms": [
+        {
+          "name": "Full buyout",
+          "seated": 12,
+          "standing": null,
+          "raw": "12ppl in PDR, Full buyouts up to 150ppl, partial buyouts and a semi-private space accommodating up to 34ppl",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Bearing West Bar & Galley",
+      "website_url": "https://www.bearingwestsf.com/",
+      "events_email": "john.giuffre@gmail.com",
+      "events_phone": null,
+      "capacity_raw": "Board Room that can host parties of 6-26 guests.",
+      "rooms": [
+        {
+          "name": "Board Room that can host parties of 6",
+          "seated": 26,
+          "standing": null,
+          "raw": "Board Room that can host parties of 6-26 guests.",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Bella Trattoria",
+      "website_url": "https://osteriabella.com/",
+      "events_email": "bella3854@yahoo.com",
+      "events_phone": null,
+      "capacity_raw": "The Wine room can do 20 people in an intimate setting. The Lounge can seat up to 70 people. The Trattoria can do 50 people.",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 20,
+          "standing": null,
+          "raw": "The Wine room can do 20 people in an intimate setting. The Lounge can seat up to 70 people. The Trattoria can do 50 people.",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7813547,
+      "lng": -122.4609009,
+      "address": "Bella Trattoria, 3848, Geary Boulevard, Jordan Park, Inner Richmond, Richmond District, San Francisco, California, 94118, United States",
+      "address_trust": "likely",
+      "label": "Bella Trattoria, 3848, Geary Boulevard, Jordan Park, Inner Richmond, Richmond District, San Francisco, California, 94118, United States"
+    },
+    {
+      "name": "Beretta Divisadero",
+      "website_url": "http://berettasf.com",
+      "events_email": "michaelaldridge@backofthehouseinc.com",
+      "events_phone": null,
+      "capacity_raw": "75",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 75,
+          "standing": null,
+          "raw": "75",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7757565,
+      "lng": -122.4383156,
+      "address": "Beretta, 661, Divisadero Street, Alamo Square, Panhandle, San Francisco, California, 95115, United States",
+      "address_trust": "likely",
+      "label": "Beretta, 661, Divisadero Street, Alamo Square, Panhandle, San Francisco, California, 95115, United States"
+    },
+    {
+      "name": "Beretta Valencia",
+      "website_url": "http://berettasf.com",
+      "events_email": "michaelaldridge@backofthehouseinc.com",
+      "events_phone": null,
+      "capacity_raw": "40",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 40,
+          "standing": null,
+          "raw": "40",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7538352,
+      "lng": -122.4206991,
+      "address": "Beretta, 1199, Valencia Street, Mission, San Francisco, California, 94110, United States",
+      "address_trust": "likely",
+      "label": "Beretta, 1199, Valencia Street, Mission, San Francisco, California, 94110, United States"
+    },
+    {
+      "name": "Bettola",
+      "website_url": "https://www.bettolasf.com/",
+      "events_email": "elena@54mint.com",
+      "events_phone": null,
+      "capacity_raw": "Library semi-private 18 seated Semi-private Cinema room : 40 seated Full buy-out : 60 seated, 70 seated",
+      "rooms": [
+        {
+          "name": "mi-private Cinema room : 40 seated Full buy-out",
+          "seated": 60,
+          "standing": 70,
+          "raw": "Library semi-private 18 seated Semi-private Cinema room : 40 seated Full buy-out : 60 seated, 70 seated",
+          "privacy": "semi_private"
+        }
+      ],
+      "lat": 37.7828936,
+      "lng": -122.4630699,
+      "address": "Bettola, 343, Clement Street, Jordan Park, Inner Richmond, Richmond District, San Francisco, California, 94118, United States",
+      "address_trust": "likely",
+      "label": "Bettola, 343, Clement Street, Jordan Park, Inner Richmond, Richmond District, San Francisco, California, 94118, United States"
+    },
+    {
+      "name": "Biscuit & Blues",
+      "website_url": "https://www.biscuitsandblues.com/",
+      "events_email": "steven@biscuitsandblues.com",
+      "events_phone": null,
+      "capacity_raw": "Up to 122",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 122,
+          "standing": null,
+          "raw": "Up to 122",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Black Cat Jazz Super Club",
+      "website_url": "http://www.blackcatsf.com",
+      "events_email": "info@blackcatsf.com",
+      "events_phone": null,
+      "capacity_raw": "Downstairs Jazz Club – 75 people; Upstairs Bar- 40 people",
+      "rooms": [
+        {
+          "name": "Downstairs Jazz Club",
+          "seated": 75,
+          "standing": null,
+          "raw": "Downstairs Jazz Club – 75 people",
+          "privacy": "private"
+        },
+        {
+          "name": "Upstairs Bar",
+          "seated": 40,
+          "standing": null,
+          "raw": "Upstairs Bar- 40 people",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Blue Mermaid Restaurant & Bar",
+      "website_url": "https://www.argonauthotel.com/fishermans-wharf-seafood-restaurants/?utm_source=gmb-restaurant&amp;utm_medium=organic&amp;utm_campaign=gmb",
+      "events_email": "emokri@noblehousehotels.com",
+      "events_phone": null,
+      "capacity_raw": "2x Semi private space 14 each, private boardroom lobby space 20*",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 2,
+          "standing": null,
+          "raw": "2x Semi private space 14 each, private boardroom lobby space 20*",
+          "privacy": "semi_private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Blue Plate",
+      "website_url": "http://blueplatesf.com",
+      "events_email": "jt@blueplatesf.com",
+      "events_phone": null,
+      "capacity_raw": "Garden-24, Porch over-looking the garden-18, whole restaurant – 49",
+      "rooms": [
+        {
+          "name": "Garden",
+          "seated": 24,
+          "standing": null,
+          "raw": "Garden-24, Porch over-looking the garden-18, whole restaurant – 49",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": 37.7451609,
+      "lng": -122.4203518,
+      "address": "Blue Plate, 3218, Mission Street, Bernal Heights, Mission, San Francisco, California, 94110, United States",
+      "address_trust": "likely",
+      "label": "Blue Plate, 3218, Mission Street, Bernal Heights, Mission, San Francisco, California, 94110, United States"
+    },
+    {
+      "name": "Boulevard Restaurant",
+      "website_url": "http://www.Boulevardrestaurant.com",
+      "events_email": "leslie@boulevardrestaurant.com",
+      "events_phone": null,
+      "capacity_raw": "L'Avenue: 52 guests seated and 70 standing; Wine Vault: 12 guests seated",
+      "rooms": [
+        {
+          "name": "L'Avenue",
+          "seated": 52,
+          "standing": 70,
+          "raw": "L'Avenue: 52 guests seated and 70 standing",
+          "privacy": "private"
+        },
+        {
+          "name": "Wine Vault",
+          "seated": 12,
+          "standing": null,
+          "raw": "Wine Vault: 12 guests seated",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7932361,
+      "lng": -122.3928913,
+      "address": "Boulevard, 1, Mission Street, Financial District, South of Market, San Francisco, California, 94105, United States",
+      "address_trust": "likely",
+      "label": "Boulevard, 1, Mission Street, Financial District, South of Market, San Francisco, California, 94105, United States"
+    },
+    {
+      "name": "Bobo's",
+      "website_url": "https://www.bobossf.com/private-dining/",
+      "events_email": "events@bobossf.com",
+      "events_phone": null,
+      "capacity_raw": "Each room ( Circo, Murano, Rialto Bridge and Piazza San Marco) can comfortably accommodate up to 25 guests",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 25,
+          "standing": null,
+          "raw": "Each room ( Circo, Murano, Rialto Bridge and Piazza San Marco) can comfortably accommodate up to 25 guests",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.8013553,
+      "lng": -122.4257239,
+      "address": "Bobo’s, Lombard Street, Nob Hill, San Francisco, California, 94123, United States",
+      "address_trust": "likely",
+      "label": "Bobo’s, Lombard Street, Nob Hill, San Francisco, California, 94123, United States"
+    },
+    {
+      "name": "Brickhouse",
+      "website_url": "https://brickhousesf.com/private-events/",
+      "events_email": "catering@brickhousesf.com",
+      "events_phone": null,
+      "capacity_raw": "Up to 30 for private upstairs Mezzanine (includes private bar) | Up to 40 for private outdoor patio (private bar option) | 400- 200 semi-private to private buyout options (up to 3 bars)",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 30,
+          "standing": null,
+          "raw": "Up to 30 for private upstairs Mezzanine (includes private bar)",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7795947,
+      "lng": -122.3951729,
+      "address": "Brickhouse Cafe and Bar, Brannan Street, South Beach, Mission Bay, South of Market, San Francisco, California, 94017, United States",
+      "address_trust": "likely",
+      "label": "Brickhouse Cafe and Bar, Brannan Street, South Beach, Mission Bay, South of Market, San Francisco, California, 94017, United States"
+    },
+    {
+      "name": "Burma Love Downtown",
+      "website_url": "https://www.burmalove.com",
+      "events_email": "events@burmainc.com",
+      "events_phone": null,
+      "capacity_raw": "Indoor private dining (50 people), and outdoor private dining (100 people)",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 50,
+          "standing": null,
+          "raw": "Indoor private dining (50 people), and outdoor private dining (100 people)",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": 37.7829023,
+      "lng": -122.4078399,
+      "address": "Burma Love, 8, Mint Plaza, Union Square, Tenderloin, South of Market, San Francisco, California, 94103, United States",
+      "address_trust": "likely",
+      "label": "Burma Love, 8, Mint Plaza, Union Square, Tenderloin, South of Market, San Francisco, California, 94103, United States"
+    },
+    {
+      "name": "Café de la Presse",
+      "website_url": "http://cafedelapresse.com",
+      "events_email": "olivier@cafedelapresse.com",
+      "events_phone": null,
+      "capacity_raw": "65",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 65,
+          "standing": null,
+          "raw": "65",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7904814,
+      "lng": -122.4054652,
+      "address": "Café de la Presse, 352, Grant Avenue, Chinatown, South of Market, San Francisco, California, 94108, United States",
+      "address_trust": "likely",
+      "label": "Café de la Presse, 352, Grant Avenue, Chinatown, South of Market, San Francisco, California, 94108, United States"
+    },
+    {
+      "name": "Cafe Tiramisu",
+      "website_url": "http://tiramisusf.com",
+      "events_email": "info@tiramisusf.com",
+      "events_phone": null,
+      "capacity_raw": "35-40 insite 40 patio",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 35,
+          "standing": null,
+          "raw": "35-40 insite 40 patio",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": 37.7912153,
+      "lng": -122.403624,
+      "address": "Cafe Tiramisu, 28, Belden Place, Union Square, Financial District, South of Market, San Francisco, California, 94104, United States",
+      "address_trust": "likely",
+      "label": "Cafe Tiramisu, 28, Belden Place, Union Square, Financial District, South of Market, San Francisco, California, 94104, United States"
+    },
+    {
+      "name": "Camino Alto",
+      "website_url": "https://www.caminoaltosf.com/",
+      "events_email": "hello@caminoaltosf.com",
+      "events_phone": null,
+      "capacity_raw": "Private Dining Space: 15–38 people",
+      "rooms": [
+        {
+          "name": "Private Dining Space",
+          "seated": 15,
+          "standing": null,
+          "raw": "Private Dining Space: 15–38 people",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Canela Bistro",
+      "website_url": "https://canelasf.com/events-catering/",
+      "events_email": "canela@canelasf.com",
+      "events_phone": null,
+      "capacity_raw": "10-75",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 10,
+          "standing": null,
+          "raw": "10-75",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Cantina Los Mayas",
+      "website_url": "https://www.cantinalosmayas.com/private-dining",
+      "events_email": "cantinalosmayas@gmail.com",
+      "events_phone": null,
+      "capacity_raw": "20",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 20,
+          "standing": null,
+          "raw": "20",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Cavana",
+      "website_url": "http://www.cavanasf.com/",
+      "events_email": "jessie@bxbhospitality.com",
+      "events_phone": null,
+      "capacity_raw": "Cavana Fully private 300, Private South Terrace 75 max, Private North Terrace 50 max, Private Cow Hollow 75 standing cocktail or 48 seated max, Whitechapel 100 max",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 300,
+          "standing": 300,
+          "raw": "Cavana Fully private 300, Private South Terrace 75 max, Private North Terrace 50 max, Private Cow Hollow 75 standing cocktail or 48 seated max, Whitechapel 100 max",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Chao Pescao",
+      "website_url": "https://www.chaopescaosf.com",
+      "events_email": "chaopescaosf@gmail.com",
+      "events_phone": null,
+      "capacity_raw": "70, 60 people seated dinner – 120 standing reception",
+      "rooms": [
+        {
+          "name": "people seated dinner",
+          "seated": 120,
+          "standing": 120,
+          "raw": "70, 60 people seated dinner – 120 standing reception",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.780692,
+      "lng": -122.4165534,
+      "address": "Chao Pescao, 272, McAllister Street, Civic Center, South of Market, San Francisco, California, 94102, United States",
+      "address_trust": "likely",
+      "label": "Chao Pescao, 272, McAllister Street, Civic Center, South of Market, San Francisco, California, 94102, United States"
+    },
+    {
+      "name": "Chapeau!",
+      "website_url": "https://www.chapeausf.com/",
+      "events_email": "gardelle@chapeausf.com",
+      "events_phone": null,
+      "capacity_raw": "Can accommodate small groups ( 10-20 ) or 40-50 for a full buyout",
+      "rooms": [
+        {
+          "name": "or 40",
+          "seated": 50,
+          "standing": null,
+          "raw": "Can accommodate small groups ( 10-20 ) or 40-50 for a full buyout",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.783384,
+      "lng": -122.4607034,
+      "address": "Chapeau!, 126, Clement Street, Jordan Park, Inner Richmond, Richmond District, San Francisco, California, 94118, United States",
+      "address_trust": "likely",
+      "label": "Chapeau!, 126, Clement Street, Jordan Park, Inner Richmond, Richmond District, San Francisco, California, 94118, United States"
+    },
+    {
+      "name": "Che Fico",
+      "website_url": "https://www.chefico.com/",
+      "events_email": "events@chefico.com",
+      "events_phone": null,
+      "capacity_raw": "Celentano Room – 16 guests, Rosalinda Room – 40 seated//70 standing",
+      "rooms": [
+        {
+          "name": "Celentano Room",
+          "seated": 16,
+          "standing": null,
+          "raw": "Celentano Room – 16 guests, Rosalinda Room – 40 seated",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7774418,
+      "lng": -122.4380351,
+      "address": "Che Fico, 838, Divisadero Street, Alamo Square, Western Addition, San Francisco, California, 94117, United States",
+      "address_trust": "likely",
+      "label": "Che Fico, 838, Divisadero Street, Alamo Square, Western Addition, San Francisco, California, 94117, United States"
+    },
+    {
+      "name": "Che Fico Parco Menlo",
+      "website_url": "https://www.cheficoparcomenlo.com/",
+      "events_email": null,
+      "events_phone": null,
+      "capacity_raw": "Braulio Room – 24 guests, Montenegro Room – 40 guests, Lucano Room – 70 guests",
+      "rooms": [
+        {
+          "name": "Braulio Room",
+          "seated": 24,
+          "standing": null,
+          "raw": "Braulio Room – 24 guests, Montenegro Room – 40 guests, Lucano Room – 70 guests",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "Outside SF bbox (name)"
+    },
+    {
+      "name": "China Live",
+      "website_url": "https://chinalivesf.com/china-live-spaces/events-private-dining/",
+      "events_email": null,
+      "events_phone": null,
+      "capacity_raw": "Space*88 =. 180, Gold Mountain Lounge = 40, Cold Drinks Bar =. 60, The Library = 24",
+      "rooms": [
+        {
+          "name": "Gold Mountain Lounge",
+          "seated": 40,
+          "standing": null,
+          "raw": "Space*88 =. 180, Gold Mountain Lounge = 40, Cold Drinks Bar =. 60, The Library = 24",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7979135,
+      "lng": -122.407877,
+      "address": "China Live, 644, Broadway, Telegraph Hill, Nob Hill, South of Market, San Francisco, California, 94133, United States",
+      "address_trust": "likely",
+      "label": "China Live, 644, Broadway, Telegraph Hill, Nob Hill, South of Market, San Francisco, California, 94133, United States"
+    },
+    {
+      "name": "Cioppino's",
+      "website_url": "https://www.cioppinosf.com/group-dining",
+      "events_email": null,
+      "events_phone": null,
+      "capacity_raw": "Semi-private banquet room (curtain closures) can accommodate seated groups up to 60 people or standing receptions up to 100 people. Full buyouts also available.",
+      "rooms": [
+        {
+          "name": "Full buyout",
+          "seated": 60,
+          "standing": 60,
+          "raw": "Semi-private banquet room (curtain closures) can accommodate seated groups up to 60 people or standing receptions up to 100 people. Full buyouts also available.",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.8080152,
+      "lng": -122.4193323,
+      "address": "Cioppino's, 400, Jefferson Street, Fisherman's Wharf, North Beach, San Francisco, California, 94109, United States",
+      "address_trust": "likely",
+      "label": "Cioppino's, 400, Jefferson Street, Fisherman's Wharf, North Beach, San Francisco, California, 94109, United States"
+    },
+    {
+      "name": "Copra",
+      "website_url": "https://ettan.tripleseat.com/party_request/29121",
+      "events_email": "events@ettanrestaurant.com",
+      "events_phone": null,
+      "capacity_raw": "40 seated, 55 for reception",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 40,
+          "standing": 55,
+          "raw": "40 seated, 55 for reception",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7853743,
+      "lng": -122.4328492,
+      "address": "Copra, 1700, Fillmore Street, Fillmore District, Western Addition, San Francisco, California, 94115, United States",
+      "address_trust": "likely",
+      "label": "Copra, 1700, Fillmore Street, Fillmore District, Western Addition, San Francisco, California, 94115, United States"
+    },
+    {
+      "name": "Coqueta",
+      "website_url": "https://www.coquetasf.com/",
+      "events_email": "events@coquetasf.restaurant",
+      "events_phone": "415-704-8866",
+      "capacity_raw": "Bar5 – up to 40 guests for Happy Hour or standing reception, King's Table in the Main Cocina up to 20 guests, Main Cocina – buyout up to 100, Bar5 and Cocina – buyout up to 150",
+      "rooms": [
+        {
+          "name": "Bar5",
+          "seated": null,
+          "standing": 40,
+          "raw": "Bar5 – up to 40 guests for Happy Hour or standing reception, King's Table in the Main Cocina up to 20 guests, Main Cocina – buyout up to 100, Bar5 and Cocina – buyout up to 150",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7985047,
+      "lng": -122.396577,
+      "address": "Coqueta, Pier 5, The Embarcadero, Financial District, South of Market, San Francisco, California, 94111, United States",
+      "address_trust": "likely",
+      "label": "Coqueta, Pier 5, The Embarcadero, Financial District, South of Market, San Francisco, California, 94111, United States"
+    },
+    {
+      "name": "Corzetti",
+      "website_url": "http://corzettisf.com",
+      "events_email": "michaelaldridge@backofthehouseinc.com",
+      "events_phone": null,
+      "capacity_raw": "Private Dining room 36, Full Restaurant 150",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 36,
+          "standing": null,
+          "raw": "Private Dining room 36, Full Restaurant 150",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7872857,
+      "lng": -122.4097656,
+      "address": "Corzetti, 398, Geary Street, Union Square, Tenderloin, South of Market, San Francisco, California, 94108, United States",
+      "address_trust": "likely",
+      "label": "Corzetti, 398, Geary Street, Union Square, Tenderloin, South of Market, San Francisco, California, 94108, United States"
+    },
+    {
+      "name": "Crab House on Pier 39",
+      "website_url": "https://crabhouse39.com/",
+      "events_email": "simcoreservations@simcorestaurants.com",
+      "events_phone": null,
+      "capacity_raw": "44",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 44,
+          "standing": null,
+          "raw": "44",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Creative Ideas Cafe",
+      "website_url": "https://creativeideascateringcafe.com/cafe",
+      "events_email": "orders@cicateringsf.com",
+      "events_phone": null,
+      "capacity_raw": "16",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 16,
+          "standing": null,
+          "raw": "16",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Cubita",
+      "website_url": "https://www.cubitasf.com/",
+      "events_email": "michaelaldridge@backofthehouseinc.com",
+      "events_phone": null,
+      "capacity_raw": "Semi Private 50, Full restaurant 150",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 50,
+          "standing": null,
+          "raw": "Semi Private 50, Full restaurant 150",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Curio Bar SF and The Chapel",
+      "website_url": "https://www.curiobarsf.com/private-events",
+      "events_email": "patricia@thechapelsf.com",
+      "events_phone": null,
+      "capacity_raw": "100 patio, 100 Curio bar, 100 Main bar, 500 The Chapel music venue",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 100,
+          "standing": null,
+          "raw": "100 patio, 100 Curio bar, 100 Main bar, 500 The Chapel music venue",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Damansara",
+      "website_url": "https://damansarasf.com/",
+      "events_email": "contact@damansarasf.com",
+      "events_phone": null,
+      "capacity_raw": "40 people seated at tables, and 10 people seated at bar/ counter",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 40,
+          "standing": null,
+          "raw": "40 people seated at tables, and 10 people seated at bar/ counter",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7424666,
+      "lng": -122.4264207,
+      "address": "Damansara, 1781, Church Street, Noe Valley, Mission, San Francisco, California, 94110, United States",
+      "address_trust": "likely",
+      "label": "Damansara, 1781, Church Street, Noe Valley, Mission, San Francisco, California, 94110, United States"
+    },
+    {
+      "name": "Delfina Restaurant",
+      "website_url": "https://www.delfinasf.com/",
+      "events_email": "anne@delfinasf.com",
+      "events_phone": null,
+      "capacity_raw": "28",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 28,
+          "standing": null,
+          "raw": "28",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7614146,
+      "lng": -122.424342,
+      "address": "Delfina, 3621, 18th Street, Castro District, Mission, San Francisco, California, 94110, United States",
+      "address_trust": "likely",
+      "label": "Delfina, 3621, 18th Street, Castro District, Mission, San Francisco, California, 94110, United States"
+    },
+    {
+      "name": "Delarosa Yerba Buena",
+      "website_url": "http://delarosasf.com",
+      "events_email": "michaelaldridge@backofthehouseinc.com",
+      "events_phone": null,
+      "capacity_raw": "Patio 50, Full restaurant 72",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 50,
+          "standing": null,
+          "raw": "Patio 50, Full restaurant 72",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7856627,
+      "lng": -122.4044407,
+      "address": "Delarosa, 37, Yerba Buena Lane, Union Square, Tenderloin, South of Market, San Francisco, California, 94103, United States",
+      "address_trust": "likely",
+      "label": "Delarosa, 37, Yerba Buena Lane, Union Square, Tenderloin, South of Market, San Francisco, California, 94103, United States"
+    },
+    {
+      "name": "E&O Kitchen and Bar",
+      "website_url": "http://www.eandokitchen.com",
+      "events_email": "snahm@eosanfrancisco.com",
+      "events_phone": null,
+      "capacity_raw": "PEARL Room-up to 14 guests | E&O Space- up to 40 seated, 50 standing reception | LOGE Space- 20 seated, 25 standing reception | N. MEZZANINE Space- up to 80 seated, 100 cocktail recpeption | FULL MEZZANINE- up to 150 seated, 200 cocktail reception | CINNABAR Room- up to 55 seated, 70 cocktail reception, FULL RESTAURANT BUYOUT-250 seated, 350 cocktail reception",
+      "rooms": [
+        {
+          "name": "PEARL Room",
+          "seated": 14,
+          "standing": null,
+          "raw": "PEARL Room-up to 14 guests",
+          "privacy": "private"
+        },
+        {
+          "name": "E&O Space- up to",
+          "seated": 40,
+          "standing": 50,
+          "raw": "E&O Space- up to 40 seated, 50 standing reception",
+          "privacy": "private"
+        },
+        {
+          "name": "LOGE Space",
+          "seated": 20,
+          "standing": 25,
+          "raw": "LOGE Space- 20 seated, 25 standing reception",
+          "privacy": "private"
+        },
+        {
+          "name": "N. MEZZANINE Space- up to",
+          "seated": 80,
+          "standing": 100,
+          "raw": "N. MEZZANINE Space- up to 80 seated, 100 cocktail recpeption",
+          "privacy": "private"
+        },
+        {
+          "name": "FULL MEZZANINE- up to",
+          "seated": 150,
+          "standing": 200,
+          "raw": "FULL MEZZANINE- up to 150 seated, 200 cocktail reception",
+          "privacy": "private"
+        },
+        {
+          "name": "CINNABAR Room- up to",
+          "seated": 55,
+          "standing": 70,
+          "raw": "CINNABAR Room- up to 55 seated, 70 cocktail reception, FULL RESTAURANT BUYOUT-250 seated, 350 cocktail reception",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7896936,
+      "lng": -122.4058624,
+      "address": "E&O Kitchen and Bar, 314, Sutter Street, Union Square, Financial District, South of Market, San Francisco, California, 94108, United States",
+      "address_trust": "likely",
+      "label": "E&O Kitchen and Bar, 314, Sutter Street, Union Square, Financial District, South of Market, San Francisco, California, 94108, United States"
+    },
+    {
+      "name": "Eagle Cafe",
+      "website_url": "https://eaglecafe.com/",
+      "events_email": "simcoreservations@simcorestaurants.com",
+      "events_phone": null,
+      "capacity_raw": "private dining buyout capacity – 85 standing, 50 seated",
+      "rooms": [
+        {
+          "name": "private dining buyout capacity",
+          "seated": 50,
+          "standing": 85,
+          "raw": "private dining buyout capacity – 85 standing, 50 seated",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.8087287,
+      "lng": -122.41038,
+      "address": "Eagle Cafe, Pier 39, North Beach, San Francisco, California, 94133, United States",
+      "address_trust": "likely",
+      "label": "Eagle Cafe, Pier 39, North Beach, San Francisco, California, 94133, United States"
+    },
+    {
+      "name": "Early to Rise",
+      "website_url": "https://www.earlytorisesf.com/",
+      "events_email": null,
+      "events_phone": null,
+      "capacity_raw": "Full buyout, 65 people. Group dining package of parties up to 20 available as well.",
+      "rooms": [
+        {
+          "name": "Full buyout",
+          "seated": 65,
+          "standing": null,
+          "raw": "Full buyout, 65 people. Group dining package of parties up to 20 available as well.",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7772424,
+      "lng": -122.4419284,
+      "address": "Early to Rise, 1801, McAllister Street, North of Panhandle, Western Addition, San Francisco, California, 94115, United States",
+      "address_trust": "likely",
+      "label": "Early to Rise, 1801, McAllister Street, North of Panhandle, Western Addition, San Francisco, California, 94115, United States"
+    },
+    {
+      "name": "EPIC Steak",
+      "website_url": "http://www.epicsteak.com",
+      "events_email": "amber@epicsteak.com",
+      "events_phone": null,
+      "capacity_raw": "Bay Room 10-70 Guests; Quiver Lounge 10-60 Guests ;Enclosed Piazza 50-90 Guests",
+      "rooms": [
+        {
+          "name": "Bay Room 10",
+          "seated": 70,
+          "standing": null,
+          "raw": "Bay Room 10-70 Guests",
+          "privacy": "private"
+        },
+        {
+          "name": "Quiver Lounge 10",
+          "seated": 60,
+          "standing": null,
+          "raw": "Quiver Lounge 10-60 Guests",
+          "privacy": "private"
+        },
+        {
+          "name": "Enclosed Piazza 50",
+          "seated": 90,
+          "standing": null,
+          "raw": "Enclosed Piazza 50-90 Guests",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7907487,
+      "lng": -122.389353,
+      "address": "Epic Steak, 369, The Embarcadero, Rincon Hill, Financial District, South of Market, San Francisco, California, 94105, United States",
+      "address_trust": "likely",
+      "label": "Epic Steak, 369, The Embarcadero, Rincon Hill, Financial District, South of Market, San Francisco, California, 94105, United States"
+    },
+    {
+      "name": "Fior d'Italia",
+      "website_url": "http://fior.com",
+      "events_email": "trudy@fior.com",
+      "events_phone": null,
+      "capacity_raw": "10, 20, 35, 80",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 10,
+          "standing": null,
+          "raw": "10, 20, 35, 80",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.8043304,
+      "lng": -122.413506,
+      "address": "Ristorante Fior d'Italia, 2237, Mason Street, Fisherman's Wharf, North Beach, San Francisco, California, 94133, United States",
+      "address_trust": "likely",
+      "label": "Ristorante Fior d'Italia, 2237, Mason Street, Fisherman's Wharf, North Beach, San Francisco, California, 94133, United States"
+    },
+    {
+      "name": "Fiorella Clement",
+      "website_url": "https://www.fiorella-sf.com/large-parties-clement-1",
+      "events_email": "groupdining@fiorella-sf.com",
+      "events_phone": null,
+      "capacity_raw": "Large tables for 12-18, private patio buyouts for up to 35, and restaurant buyouts for up to 100",
+      "rooms": [
+        {
+          "name": "Large tables for 12",
+          "seated": 18,
+          "standing": null,
+          "raw": "Large tables for 12-18, private patio buyouts for up to 35, and restaurant buyouts for up to 100",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.781915,
+      "lng": -122.4845176,
+      "address": "Fiorella Clement, 2339, Clement Street, Richmond District, San Francisco, California, 94121, United States",
+      "address_trust": "likely",
+      "label": "Fiorella Clement, 2339, Clement Street, Richmond District, San Francisco, California, 94121, United States"
+    },
+    {
+      "name": "Fiorella Polk",
+      "website_url": "https://www.fiorella-sf.com/large-parties-polk-1",
+      "events_email": "groupdining@fiorella-sf.com",
+      "events_phone": null,
+      "capacity_raw": "Large tables for 12-18, parklet for up to 34, and restaurant buyouts for up to 100",
+      "rooms": [
+        {
+          "name": "Large tables for 12",
+          "seated": 18,
+          "standing": null,
+          "raw": "Large tables for 12-18, parklet for up to 34, and restaurant buyouts for up to 100",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.797552,
+      "lng": -122.421961,
+      "address": "Fiorella Polk Street, 2238;2240, Polk Street, Russian Hill, Nob Hill, South of Market, San Francisco, California, 94109, United States",
+      "address_trust": "likely",
+      "label": "Fiorella Polk Street, 2238;2240, Polk Street, Russian Hill, Nob Hill, South of Market, San Francisco, California, 94109, United States"
+    },
+    {
+      "name": "Fiorella Sunset",
+      "website_url": "https://www.fiorella-sf.com/large-parties-sunset-1-1",
+      "events_email": "groupdining@fiorella-sf.com",
+      "events_phone": null,
+      "capacity_raw": "Large tables for 12-18, partial rooftop buyouts for up to 28, full rooftop buyouts for up to 60, and restaurant buyouts for up to 130",
+      "rooms": [
+        {
+          "name": "Large tables for 12",
+          "seated": 18,
+          "standing": null,
+          "raw": "Large tables for 12-18, partial rooftop buyouts for up to 28, full rooftop buyouts for up to 60, and restaurant buyouts for up to 130",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7651461,
+      "lng": -122.466265,
+      "address": "Fiorella Sunset, 1240, 9th Avenue, Inner Sunset, Richmond District, San Francisco, California, 94122, United States",
+      "address_trust": "likely",
+      "label": "Fiorella Sunset, 1240, 9th Avenue, Inner Sunset, Richmond District, San Francisco, California, 94122, United States"
+    },
+    {
+      "name": "Flores",
+      "website_url": "http://floressf.com",
+      "events_email": "michaelaldridge@backofthehouseinc.com",
+      "events_phone": null,
+      "capacity_raw": "30",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 30,
+          "standing": null,
+          "raw": "30",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7975643,
+      "lng": -122.4325655,
+      "address": "Flores, 2026;2030, Union Street, Cow Hollow, Pacific Heights, San Francisco, California, 94123, United States",
+      "address_trust": "likely",
+      "label": "Flores, 2026;2030, Union Street, Cow Hollow, Pacific Heights, San Francisco, California, 94123, United States"
+    },
+    {
+      "name": "Flour + Water",
+      "website_url": "https://www.flourandwater.com/private-dining-events/",
+      "events_email": "events@fwhospitality.com",
+      "events_phone": null,
+      "capacity_raw": "The Test Kitchen at Flour + Water Capacity: 10 seated guests Menu pricing: $150 per person, served family style (includes tables snacks, three antipasti, a brodo course, two pastas with contorni, pizza course & individual dessert) F&B minimum (exclusive of an 8.625% sales tax, 6.5% SF Mandate, 5% Booking Fee, 1% Zero Food Print surcharge and discretionary gratuity): $1,500 (Sunday-Wednesday) $2,000 (Thursday-Saturday) The Dough Room at Flour + Water Capacity: 14 seated guests Menu pricing: $135 per person, served family style (includes table snacks, two antipasti, a pizza course, two pastas with contorni & individual dessert) F&B minimum (exclusive of an 8.625% sales tax, 6.5% SF Mandate, 5% Booking Fee, 1% Zero Food Print surcharge and discretionary gratuity): $2,000 (Sunday-Wednesday) $2,500 (Thursday-Saturday)",
+      "rooms": [
+        {
+          "name": "Water Capacity",
+          "seated": 10,
+          "standing": null,
+          "raw": "The Test Kitchen at Flour + Water Capacity: 10 seated guests Menu pricing: $150 per person, served family style (includes tables snacks, three antipasti, a brodo course, two pastas with contorni, pizza course & individual dessert) F&B minimum (exclusive of an 8.625% sales tax, 6.5% SF Mandate, 5% Booking Fee, 1% Zero Food Print surcharge and discretionary gratuity): $1,500 (Sunday-Wednesday) $2,000 (Thursday-Saturday) The Dough Room at Flour + Water Capacity: 14 seated guests Menu pricing: $135 per person, served family style (includes table snacks, two antipasti, a pizza course, two pastas with contorni & individual dessert) F&B minimum (exclusive of an 8.625% sales tax, 6.5% SF Mandate, 5% Booking Fee, 1% Zero Food Print surcharge and discretionary gratuity): $2,000 (Sunday-Wednesday) $2,500 (Thursday-Saturday)",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7589266,
+      "lng": -122.41238,
+      "address": "Flour + Water, 2401, Harrison Street, Mission, San Francisco, California, 94110, United States",
+      "address_trust": "likely",
+      "label": "Flour + Water, 2401, Harrison Street, Mission, San Francisco, California, 94110, United States"
+    },
+    {
+      "name": "Fog Harbor Fish House",
+      "website_url": "https://fogharbor.com/private-events/",
+      "events_email": "simcoreservations@simcorestaurants.com",
+      "events_phone": null,
+      "capacity_raw": "private 52 guests / semi-private 56 guests",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 52,
+          "standing": null,
+          "raw": "private 52 guests / semi-private 56 guests",
+          "privacy": "semi_private"
+        }
+      ],
+      "lat": 37.8090055,
+      "lng": -122.410295,
+      "address": "Fog Harbor Fish House, Pier 39, North Beach, San Francisco, California, 94133, United States",
+      "address_trust": "likely",
+      "label": "Fog Harbor Fish House, Pier 39, North Beach, San Francisco, California, 94133, United States"
+    },
+    {
+      "name": "Gigi's",
+      "website_url": "https://www.meetatgigis.com/",
+      "events_email": "info@meetatgigis.com",
+      "events_phone": null,
+      "capacity_raw": null,
+      "rooms": [],
+      "lat": 37.8058095,
+      "lng": -122.42302,
+      "address": "Gigi + Rose, North Point Street, Fisherman's Wharf, San Francisco, California, 90214, United States",
+      "address_trust": "likely",
+      "label": "Gigi + Rose, North Point Street, Fisherman's Wharf, San Francisco, California, 90214, United States"
+    },
+    {
+      "name": "Goat Hill Pizza",
+      "website_url": "http://www.goathill.com",
+      "events_email": "office@goathill.com",
+      "events_phone": null,
+      "capacity_raw": "80+",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 80,
+          "standing": null,
+          "raw": "80+",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7624058,
+      "lng": -122.3976476,
+      "address": "Goat Hill Pizza, 300, Connecticut Street, Potrero Hill, Mission, San Francisco, California, 94107, United States",
+      "address_trust": "likely",
+      "label": "Goat Hill Pizza, 300, Connecticut Street, Potrero Hill, Mission, San Francisco, California, 94107, United States"
+    },
+    {
+      "name": "Gozu",
+      "website_url": "https://www.gozusf.com/private-events",
+      "events_email": "info@gozusf.com",
+      "events_phone": null,
+      "capacity_raw": "PDR: 12, Full Restaurant Buyout, 50",
+      "rooms": [
+        {
+          "name": "PDR",
+          "seated": 12,
+          "standing": null,
+          "raw": "PDR: 12, Full Restaurant Buyout, 50",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Gumbo Social",
+      "website_url": "https://www.gumbosocial.com/",
+      "events_email": "hello@gumbosocial.com",
+      "events_phone": null,
+      "capacity_raw": "30",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 30,
+          "standing": null,
+          "raw": "30",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7311311,
+      "lng": -122.3922249,
+      "address": "Gumbo Social, 5176, 3rd Street, Bayview District, San Francisco, California, 94124, United States",
+      "address_trust": "likely",
+      "label": "Gumbo Social, 5176, 3rd Street, Bayview District, San Francisco, California, 94124, United States"
+    },
+    {
+      "name": "Harborview Restaurant & Bar",
+      "website_url": "http://harborviewsf.com",
+      "events_email": "info@harborviewsf.com",
+      "events_phone": null,
+      "capacity_raw": "20 – Macau Room, 24 – Hong Kong Room, 33 – Shanghai Room, 50 – Asia Room, 120 – Bar & Lounge, Main Dining Room – 200-250, Patio – 200",
+      "rooms": [
+        {
+          "name": "Main Dining Room",
+          "seated": 200,
+          "standing": null,
+          "raw": "20 – Macau Room, 24 – Hong Kong Room, 33 – Shanghai Room, 50 – Asia Room, 120 – Bar & Lounge, Main Dining Room – 200-250, Patio – 200",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Hilda and Jesse",
+      "website_url": "https://www.hildaandjessesf.com/events",
+      "events_email": "events@hildaandjessesf.com",
+      "events_phone": null,
+      "capacity_raw": "Main Dining Room 20, Entire Restaurant 36",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 20,
+          "standing": null,
+          "raw": "Main Dining Room 20, Entire Restaurant 36",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.8001073,
+      "lng": -122.4109558,
+      "address": "Hilda and Jesse, 701, Union Street, Russian Hill, North Beach, San Francisco, California, 94133, United States",
+      "address_trust": "likely",
+      "label": "Hilda and Jesse, 701, Union Street, Russian Hill, North Beach, San Francisco, California, 94133, United States"
+    },
+    {
+      "name": "Ideale",
+      "website_url": "https://www.idealerestaurant.com/",
+      "events_email": "eventsideale@gmail.com",
+      "events_phone": null,
+      "capacity_raw": "Full buy-out 85 seated or 100 standing Private Room: 50 seated, 50 standing Semi-private Room: 35 seated, 45 standing",
+      "rooms": [
+        {
+          "name": "Full buy-out",
+          "seated": 85,
+          "standing": 100,
+          "raw": "Full buy-out 85 seated or 100 standing Private Room: 50 seated, 50 standing Semi-private Room: 35 seated, 45 standing",
+          "privacy": "semi_private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Isa",
+      "website_url": "http://www.isarestaurant.com",
+      "events_email": "sam@isarestaurant.com",
+      "events_phone": null,
+      "capacity_raw": "Heated & Covered courtyard -90 guests, Inside main dining hall – 40 guests",
+      "rooms": [
+        {
+          "name": "Heated & Covered courtyard",
+          "seated": 90,
+          "standing": null,
+          "raw": "Heated & Covered courtyard -90 guests, Inside main dining hall – 40 guests",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.8001044,
+      "lng": -122.4376422,
+      "address": "Isa, 3324, Steiner Street, Cow Hollow, Marina District, San Francisco, California, 94123, United States",
+      "address_trust": "likely",
+      "label": "Isa, 3324, Steiner Street, Cow Hollow, Marina District, San Francisco, California, 94123, United States"
+    },
+    {
+      "name": "Johnny Foley's",
+      "website_url": "https://www.johnnyfoleys.com/",
+      "events_email": "johnnyfoleys@live.com",
+      "events_phone": null,
+      "capacity_raw": "The Parlour – 36 guests seated or 40 standing The Cellar – 70 guests seated or 120 standing Main Floor full buyout – 250 guests",
+      "rooms": [
+        {
+          "name": "The Parlour",
+          "seated": 36,
+          "standing": 40,
+          "raw": "The Parlour – 36 guests seated or 40 standing The Cellar – 70 guests seated or 120 standing Main Floor full buyout – 250 guests",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7862372,
+      "lng": -122.408751,
+      "address": "Johnny Foley's Irish House, 243, O'Farrell Street, Union Square, Tenderloin, South of Market, San Francisco, California, 94102, United States",
+      "address_trust": "likely",
+      "label": "Johnny Foley's Irish House, 243, O'Farrell Street, Union Square, Tenderloin, South of Market, San Francisco, California, 94102, United States"
+    },
+    {
+      "name": "John's Grill",
+      "website_url": "https://www.johnsgrill.com/private-events/",
+      "events_email": "events@johnsgrill.com",
+      "events_phone": null,
+      "capacity_raw": "Club Room: 20 guests, Astor Room: 50 guests seated, 60 guests standing. Hammett's Den: 100 guests seated, 180 standing.",
+      "rooms": [
+        {
+          "name": "Club Room: 20 guests, Astor Room",
+          "seated": 50,
+          "standing": 60,
+          "raw": "Club Room: 20 guests, Astor Room: 50 guests seated, 60 guests standing. Hammett's Den: 100 guests seated, 180 standing.",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7854639,
+      "lng": -122.4071525,
+      "address": "John's Grill Live Jazz, 63, Ellis Street, Union Square, Tenderloin, South of Market, San Francisco, California, 94102, United States",
+      "address_trust": "likely",
+      "label": "John's Grill Live Jazz, 63, Ellis Street, Union Square, Tenderloin, South of Market, San Francisco, California, 94102, United States"
+    },
+    {
+      "name": "Kaiyo",
+      "website_url": "http://www.kaiyosf.com",
+      "events_email": "jessie@bxbhospitality.com",
+      "events_phone": null,
+      "capacity_raw": "Kaiyo Fully private 225",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 225,
+          "standing": null,
+          "raw": "Kaiyo Fully private 225",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7979631,
+      "lng": -122.4295323,
+      "address": "KAIYŌ, 1838, Union Street, Pacific Heights, San Francisco, California, 94123, United States",
+      "address_trust": "likely",
+      "label": "KAIYŌ, 1838, Union Street, Pacific Heights, San Francisco, California, 94123, United States"
+    },
+    {
+      "name": "Kitava- Oakland",
+      "website_url": "https://www.kitava.com/",
+      "events_email": "catering-oakland@kitava.com",
+      "events_phone": null,
+      "capacity_raw": "Reservations for parties between 10-15 people. Full and partial restaurant buyouts available for larger groups.",
+      "rooms": [
+        {
+          "name": "Reservations for parties between 10",
+          "seated": 15,
+          "standing": null,
+          "raw": "Reservations for parties between 10-15 people. Full and partial restaurant buyouts available for larger groups.",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "Outside SF bbox (name)"
+    },
+    {
+      "name": "Lazy Bear",
+      "website_url": "http://www.lazybearsf.com",
+      "events_email": "jennie.kim.lee@gmail.com",
+      "events_phone": null,
+      "capacity_raw": "Main Dining Room – PAX: 44 max; Mezzanine Semi-Private Room PAX 14; Standup Cocktail Reception – PAX 90",
+      "rooms": [
+        {
+          "name": "PAX",
+          "seated": 44,
+          "standing": null,
+          "raw": "Main Dining Room – PAX: 44 max",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7603171,
+      "lng": -122.4197672,
+      "address": "Lazy Bear, 3416, 19th Street, Mission, San Francisco, California, 94110, United States",
+      "address_trust": "likely",
+      "label": "Lazy Bear, 3416, 19th Street, Mission, San Francisco, California, 94110, United States"
+    },
+    {
+      "name": "Lolinda",
+      "website_url": "http://lolindasf.com",
+      "events_email": "michaelaldridge@backofthehouseinc.com",
+      "events_phone": null,
+      "capacity_raw": "100",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 100,
+          "standing": null,
+          "raw": "100",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Luce",
+      "website_url": "https://www.lucewinerestaurant.com/private-dining-san-francisco",
+      "events_email": "nathan.linker@ihg.com",
+      "events_phone": null,
+      "capacity_raw": "16",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 16,
+          "standing": null,
+          "raw": "16",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Mastro's Steakhouse",
+      "website_url": "https://www.mastrosrestaurants.com/private-events-san-francisco/",
+      "events_email": null,
+      "events_phone": null,
+      "capacity_raw": "Mastro’s Room (80). This room can be split into two private rooms as well: Mastro’s 1 (48) and Mastro’s 2 (28) Mastro’s Terrace (106). Heated, enclosed, weather resistant rooftop. Full and Partial Buyouts (120-350). Semiprivate and Main Dining Room options (12-80).",
+      "rooms": [
+        {
+          "name": "Full buyout",
+          "seated": 80,
+          "standing": null,
+          "raw": "Mastro’s Room (80). This room can be split into two private rooms as well: Mastro’s 1 (48) and Mastro’s 2 (28) Mastro’s Terrace (106). Heated, enclosed, weather resistant rooftop. Full and Partial Buyouts (120-350). Semiprivate and Main Dining Room options (12-80).",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7870641,
+      "lng": -122.40964,
+      "address": "Mastro's Steakhouse, 399, Geary Street, Union Square, Tenderloin, South of Market, San Francisco, California, 94102, United States",
+      "address_trust": "likely",
+      "label": "Mastro's Steakhouse, 399, Geary Street, Union Square, Tenderloin, South of Market, San Francisco, California, 94102, United States"
+    },
+    {
+      "name": "Merkado",
+      "website_url": "https://www.merkadosf.com/private-events/",
+      "events_email": "privatedining@merkadosf.com",
+      "events_phone": null,
+      "capacity_raw": "1. Chef's Table (semi-private): Up to 22 guests – seated. 2. Tequila Tasting Room (private): up to 28 guests – seated / up to 40 guests – standing reception. 3. La Cantina (semi-private): up to 26 guests – seated / up to 40 guests – standing reception. 4. La Plaza de Agave (private): 80+ guests – seated / 200 guests – standing reception 5. Outdoor Patio (private): 40-80 guests",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 1,
+          "standing": 1,
+          "raw": "1. Chef's Table (semi-private): Up to 22 guests – seated. 2. Tequila Tasting Room (private): up to 28 guests – seated / up to 40 guests – standing reception. 3. La Cantina (semi-private): up to 26 guests – seated / up to 40 guests – standing reception. 4. La Plaza de Agave (private): 80+ guests – seated / 200 guests – standing reception 5. Outdoor Patio (private): 40-80 guests",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Mersea",
+      "website_url": "https://www.mersea.restaurant/",
+      "events_email": "events@mersea.restaurant",
+      "events_phone": null,
+      "capacity_raw": "The Boardroom (50), The Games Patio (60), The Golden Hour Bar (50), Venue Buyout (250), Venue & Great Lawn Buyout (2,000)",
+      "rooms": [
+        {
+          "name": "Full buyout",
+          "seated": 50,
+          "standing": null,
+          "raw": "The Boardroom (50), The Games Patio (60), The Golden Hour Bar (50), Venue Buyout (250), Venue & Great Lawn Buyout (2,000)",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.8225435,
+      "lng": -122.3756309,
+      "address": "Mersea, 669, Avenue of the Palms, San Francisco, California, 94130, United States",
+      "address_trust": "likely",
+      "label": "Mersea, 669, Avenue of the Palms, San Francisco, California, 94130, United States"
+    },
+    {
+      "name": "Montesacro Marina",
+      "website_url": "https://montesacro.com/",
+      "events_email": "elena@54mint.com",
+      "events_phone": null,
+      "capacity_raw": "Semi-private area : 20 seated Full buy-out Main dining room + bar area : 50 seated, 75 standing",
+      "rooms": [
+        {
+          "name": "seated Full buy-out Main dining room + bar area",
+          "seated": 50,
+          "standing": 75,
+          "raw": "Semi-private area : 20 seated Full buy-out Main dining room + bar area : 50 seated, 75 standing",
+          "privacy": "semi_private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Montesacro SOMA",
+      "website_url": "https://montesacro.com/",
+      "events_email": "elena@mintgroupsf.com",
+      "events_phone": null,
+      "capacity_raw": "Full buyout: 65 people seated and 80 standing. Private dining experience: 14 seated",
+      "rooms": [
+        {
+          "name": "Full buyout",
+          "seated": 65,
+          "standing": 65,
+          "raw": "Full buyout: 65 people seated and 80 standing. Private dining experience: 14 seated",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7815704,
+      "lng": -122.4100938,
+      "address": "Montesacro, 510, Stevenson Street, West SoMa, Tenderloin, South of Market, San Francisco, California, 94103, United States",
+      "address_trust": "likely",
+      "label": "Montesacro, 510, Stevenson Street, West SoMa, Tenderloin, South of Market, San Francisco, California, 94103, United States"
+    },
+    {
+      "name": "Mr. Tipple's Jazz Club",
+      "website_url": "https://mrtipplessf.com/private-events/",
+      "events_email": "jazz@mrtipplessf.com",
+      "events_phone": null,
+      "capacity_raw": "110",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 110,
+          "standing": null,
+          "raw": "110",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "North Beach Restaurant",
+      "website_url": "https://www.northbeachrestaurant.com/",
+      "events_email": null,
+      "events_phone": null,
+      "capacity_raw": "Wine Cellar – 100 standing, 65 seated Prosciutto Room – 20 seated Willie Brown Room – 12 seated",
+      "rooms": [
+        {
+          "name": "Wine Cellar",
+          "seated": 65,
+          "standing": 100,
+          "raw": "Wine Cellar – 100 standing, 65 seated Prosciutto Room – 20 seated Willie Brown Room – 12 seated",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7997743,
+      "lng": -122.4089177,
+      "address": "North Beach Restaurant, 1512, Stockton Street, Telegraph Hill, North Beach, San Francisco, California, 94133, United States",
+      "address_trust": "likely",
+      "label": "North Beach Restaurant, 1512, Stockton Street, Telegraph Hill, North Beach, San Francisco, California, 94133, United States"
+    },
+    {
+      "name": "Octavia",
+      "website_url": "http://www.octavia-sf.com/privatedining",
+      "events_email": "samantha@octavia-sf.com",
+      "events_phone": null,
+      "capacity_raw": "CHEF’S TABLE Capacity: 10 / PARKLET Capacity: 12/ BUYOUT EVENT Capacity: 46 seated or 60 standing",
+      "rooms": [
+        {
+          "name": "10 / PARKLET Capacity: 12/ BUYOUT EVENT Capacity",
+          "seated": 46,
+          "standing": 60,
+          "raw": "CHEF’S TABLE Capacity: 10 / PARKLET Capacity: 12/ BUYOUT EVENT Capacity: 46 seated or 60 standing",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7864973,
+      "lng": -122.4264993,
+      "address": "Octavia, Japantown, Western Addition, San Francisco, California, 95115, United States",
+      "address_trust": "likely",
+      "label": "Octavia, Japantown, Western Addition, San Francisco, California, 95115, United States"
+    },
+    {
+      "name": "Ofena",
+      "website_url": "https://ofenasf.com/",
+      "events_email": "info@ofenasf.com",
+      "events_phone": "(415) 347-7272",
+      "capacity_raw": "Private dining room, 30 seated, 40-45 standing",
+      "rooms": [
+        {
+          "name": "Private dining room,",
+          "seated": 30,
+          "standing": 40,
+          "raw": "Private dining room, 30 seated, 40-45 standing",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Old Skool Cafe",
+      "website_url": "https://www.oldskoolcafe.org/",
+      "events_email": "events@oldskoolcafe.org",
+      "events_phone": null,
+      "capacity_raw": "Semi-private alcove that seats 12 (curtain can be drawn), lofted lounge seating for 15, full restaurant buyout: 65-70",
+      "rooms": [
+        {
+          "name": "full restaurant buyout",
+          "seated": 65,
+          "standing": null,
+          "raw": "Semi-private alcove that seats 12 (curtain can be drawn), lofted lounge seating for 15, full restaurant buyout: 65-70",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7342366,
+      "lng": -122.390519,
+      "address": "Old Skool Cafe, 1429, Mendell Street, Bayview District, San Francisco, California, 94124, United States",
+      "address_trust": "likely",
+      "label": "Old Skool Cafe, 1429, Mendell Street, Bayview District, San Francisco, California, 94124, United States"
+    },
+    {
+      "name": "One Market",
+      "website_url": "https://onemarket.com/private-dining/",
+      "events_email": "events@onemarket.com",
+      "events_phone": null,
+      "capacity_raw": "10-500, Club & Atrium Rooms – 40ea or 80 combined; Wine & Wall 100 Pavilion 500+ Main Restaurant 200",
+      "rooms": [
+        {
+          "name": "Club & Atrium Rooms",
+          "seated": 40,
+          "standing": null,
+          "raw": "10-500, Club & Atrium Rooms – 40ea or 80 combined",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.79382,
+      "lng": -122.3948144,
+      "address": "Southern Pacific Building, 1, Market Street, Financial District, South of Market, San Francisco, California, 94105, United States",
+      "address_trust": "likely",
+      "label": "Southern Pacific Building, 1, Market Street, Financial District, South of Market, San Francisco, California, 94105, United States"
+    },
+    {
+      "name": "Oren's Hummus",
+      "website_url": "http://www.orenshummus.com",
+      "events_email": "office@orenshummus.com",
+      "events_phone": null,
+      "capacity_raw": "Buyout Main Dining Room 100",
+      "rooms": [
+        {
+          "name": "Full buyout",
+          "seated": 100,
+          "standing": null,
+          "raw": "Buyout Main Dining Room 100",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7866814,
+      "lng": -122.4023318,
+      "address": "Oren's Hummus, 71, 3rd Street, Union Square, Financial District, South of Market, San Francisco, California, 94103, United States",
+      "address_trust": "likely",
+      "label": "Oren's Hummus, 71, 3rd Street, Union Square, Financial District, South of Market, San Francisco, California, 94103, United States"
+    },
+    {
+      "name": "Osso Steakhouse",
+      "website_url": "https://www.ossosteakhouse.com/",
+      "events_email": "events@ossosteakhouse.com",
+      "events_phone": null,
+      "capacity_raw": "Private Dining Room: 32 guests at a single board-style table; suitable for up to 60 seated guests or 90 standing. The Wine Room: Semi-private dining area for 6-12 guests, conveniently situated adjacent to our wine cellar. Full Buyout: Available for events accommodating up to 190 guests.",
+      "rooms": [
+        {
+          "name": "Private Dining Room",
+          "seated": 32,
+          "standing": null,
+          "raw": "Private Dining Room: 32 guests at a single board-style table",
+          "privacy": "private"
+        },
+        {
+          "name": "Semi-private dining area for 6",
+          "seated": 12,
+          "standing": 12,
+          "raw": "suitable for up to 60 seated guests or 90 standing. The Wine Room: Semi-private dining area for 6-12 guests, conveniently situated adjacent to our wine cellar. Full Buyout: Available for events accommodating up to 190 guests.",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7910709,
+      "lng": -122.4135566,
+      "address": "Osso Steakhouse, California Street, Lower Nob Hill, Nob Hill, South of Market, San Francisco, California, 94164, United States",
+      "address_trust": "likely",
+      "label": "Osso Steakhouse, California Street, Lower Nob Hill, Nob Hill, South of Market, San Francisco, California, 94164, United States"
+    },
+    {
+      "name": "Ozumo",
+      "website_url": "https://www.ozumosanfrancisco.com/events-and-catering-2/",
+      "events_email": "mcheng@gmail.com",
+      "events_phone": null,
+      "capacity_raw": "Private Kotatsu Room 12ppl/ Private Sake Room 18ppl/ Robata Dining Room 36ppl/Pine Room 45ppl/Main Dining Room 72ppl",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 12,
+          "standing": null,
+          "raw": "Private Kotatsu Room 12ppl/ Private Sake Room 18ppl/ Robata Dining Room 36ppl/Pine Room 45ppl/Main Dining Room 72ppl",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Pacific Catch",
+      "website_url": "https://pacificcatch.com/",
+      "events_email": null,
+      "events_phone": null,
+      "capacity_raw": "Semi-private standing reception up to 45, seated dining up to 35+, outdoor heated Tiki Terrace up to 75 Contact 9thaveManagers@pacificcatch. com",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 45,
+          "standing": 45,
+          "raw": "Semi-private standing reception up to 45, seated dining up to 35+, outdoor heated Tiki Terrace up to 75 Contact 9thaveManagers@pacificcatch. com",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": 37.765762,
+      "lng": -122.4663,
+      "address": "Pacific Catch, 1200, 9th Avenue, Inner Sunset, Richmond District, San Francisco, California, 94122, United States",
+      "address_trust": "likely",
+      "label": "Pacific Catch, 1200, 9th Avenue, Inner Sunset, Richmond District, San Francisco, California, 94122, United States"
+    },
+    {
+      "name": "Palette Tea house",
+      "website_url": "https://paletteteahouse.com/",
+      "events_email": "palette.teahouse@gmail.com",
+      "events_phone": null,
+      "capacity_raw": "Private Dining Room – 12. Banquet Room – 75.",
+      "rooms": [
+        {
+          "name": "Private Dining Room",
+          "seated": 12,
+          "standing": null,
+          "raw": "Private Dining Room – 12. Banquet Room – 75.",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.8056564,
+      "lng": -122.4227625,
+      "address": "Palette Tea House, North Point Street, Fisherman's Wharf, San Francisco, California, 90214, United States",
+      "address_trust": "likely",
+      "label": "Palette Tea House, North Point Street, Fisherman's Wharf, San Francisco, California, 90214, United States"
+    },
+    {
+      "name": "Palio",
+      "website_url": "https://www.paliosf.com/private-dining",
+      "events_email": "events@paliosf.com",
+      "events_phone": null,
+      "capacity_raw": "Bakery – 20 seated/25 reception. San Pietro – 50 seated/75 reception. Campo del Palio – 120 seated/200 reception Bar/Lounge – 60 reception only",
+      "rooms": [
+        {
+          "name": "Bakery",
+          "seated": 20,
+          "standing": 20,
+          "raw": "Bakery – 20 seated/25 reception. San Pietro – 50 seated/75 reception. Campo del Palio – 120 seated/200 reception Bar/Lounge – 60 reception only",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7937986,
+      "lng": -122.4036156,
+      "address": "Palio, 640, Sacramento Street, Financial District, South of Market, San Francisco, California, 94104, United States",
+      "address_trust": "likely",
+      "label": "Palio, 640, Sacramento Street, Financial District, South of Market, San Francisco, California, 94104, United States"
+    },
+    {
+      "name": "Palm House",
+      "website_url": "https://www.palmhousesf.com/private-events",
+      "events_email": null,
+      "events_phone": null,
+      "capacity_raw": "Solarium – 16 / Patio – Seated 25 standing 35 / Kahuna Cove Seated 20 Standing 50",
+      "rooms": [
+        {
+          "name": "Solarium",
+          "seated": 16,
+          "standing": 16,
+          "raw": "Solarium – 16 / Patio – Seated 25 standing 35 / Kahuna Cove Seated 20 Standing 50",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": 37.7975445,
+      "lng": -122.4328721,
+      "address": "Palm House, Union Street, Cow Hollow, Pacific Heights, San Francisco, California, 94123, United States",
+      "address_trust": "likely",
+      "label": "Palm House, Union Street, Cow Hollow, Pacific Heights, San Francisco, California, 94123, United States"
+    },
+    {
+      "name": "Park Chalet",
+      "website_url": "https://www.parkchalet.com/services-1",
+      "events_email": "priscilla@beachchalet.com",
+      "events_phone": null,
+      "capacity_raw": "Full indoor and outdoor buyout – 300 ppl",
+      "rooms": [
+        {
+          "name": "Full indoor and outdoor buyout",
+          "seated": 300,
+          "standing": null,
+          "raw": "Full indoor and outdoor buyout – 300 ppl",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Perbacco",
+      "website_url": "http://perbaccosf.com",
+      "events_email": "privatedining@perbaccosf.com",
+      "events_phone": null,
+      "capacity_raw": "Barolo can seat up to 18. Barbaresco can seat up to 40. Barbaresco Back can seat up to 24. Mezzanine can seat up to 70 and Front Mezzanine can seat up to 20.",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 18,
+          "standing": null,
+          "raw": "Barolo can seat up to 18. Barbaresco can seat up to 40. Barbaresco Back can seat up to 24. Mezzanine can seat up to 70 and Front Mezzanine can seat up to 20.",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.793439,
+      "lng": -122.399361,
+      "address": "Perbacco, 230, California Street, Financial District, South of Market, San Francisco, California, 94111, United States",
+      "address_trust": "likely",
+      "label": "Perbacco, 230, California Street, Financial District, South of Market, San Francisco, California, 94111, United States"
+    },
+    {
+      "name": "Perry's Embarcadero",
+      "website_url": "https://www.perryssf.com/private/",
+      "events_email": "nuresh@perryssf.com",
+      "events_phone": null,
+      "capacity_raw": "Embarcadero Room 40 / Embarcadero Room plus Patio 60",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 40,
+          "standing": null,
+          "raw": "Embarcadero Room 40 / Embarcadero Room plus Patio 60",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Perry's on Union",
+      "website_url": "https://www.perryssf.com/private/",
+      "events_email": "margie@perryssf.com",
+      "events_phone": null,
+      "capacity_raw": "Back Room 50 / Enclosed Patio 24",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 50,
+          "standing": null,
+          "raw": "Back Room 50 / Enclosed Patio 24",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Piccino",
+      "website_url": "https://www.piccino.com/privateevents",
+      "events_email": "events@piccino.com",
+      "events_phone": null,
+      "capacity_raw": "Guest House 24, Nora Room 18, Violetta Room 18, Norietta Room 36",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 24,
+          "standing": null,
+          "raw": "Guest House 24, Nora Room 18, Violetta Room 18, Norietta Room 36",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7577299,
+      "lng": -122.3900248,
+      "address": "Piccino, 22nd Street, Dogpatch, Potrero Hill, San Francisco, California, 94158, United States",
+      "address_trust": "likely",
+      "label": "Piccino, 22nd Street, Dogpatch, Potrero Hill, San Francisco, California, 94158, United States"
+    },
+    {
+      "name": "Pier 23 Cafe Restaurant & Bar",
+      "website_url": "http://pier23cafe.com/privateparties",
+      "events_email": "events@pier23cafe.com",
+      "events_phone": null,
+      "capacity_raw": "Full Buyout : 200 guests, Waterfront Dining Room: 50 guests, Extended Waterfront Dining Room: 75 guests, Large Outdoor Patio: 40 guests, Sun Deck/ Beer Garden: 75 guests, Waterside Dining: 20 guests",
+      "rooms": [
+        {
+          "name": "Full Buyout",
+          "seated": 200,
+          "standing": null,
+          "raw": "Full Buyout : 200 guests, Waterfront Dining Room: 50 guests, Extended Waterfront Dining Room: 75 guests, Large Outdoor Patio: 40 guests, Sun Deck/ Beer Garden: 75 guests, Waterside Dining: 20 guests",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Pier Market Seafood",
+      "website_url": "https://piermarket.com/",
+      "events_email": "simcoreservations@simcorestaurants.com",
+      "events_phone": null,
+      "capacity_raw": "private 36 guests",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 36,
+          "standing": null,
+          "raw": "private 36 guests",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Poesia",
+      "website_url": "http://Www.poesiasf.com",
+      "events_email": "poesiarestaurant@gmail.com",
+      "events_phone": null,
+      "capacity_raw": "Indoor “Nonna’s Dining Room” 25 people- outdoor patio 15 to 45 people",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 25,
+          "standing": null,
+          "raw": "Indoor “Nonna’s Dining Room” 25 people- outdoor patio 15 to 45 people",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": 37.7610748,
+      "lng": -122.4343537,
+      "address": "Poesia, 4072, 18th Street, Castro District, Mission, San Francisco, California, 94114, United States",
+      "address_trust": "likely",
+      "label": "Poesia, 4072, 18th Street, Castro District, Mission, San Francisco, California, 94114, United States"
+    },
+    {
+      "name": "Prospect",
+      "website_url": "http://www.prospectsf.com",
+      "events_email": "events@prospectsf.com",
+      "events_phone": null,
+      "capacity_raw": "Private Room (50 max), Semi Private (35max), Full Buyout (200max)",
+      "rooms": [
+        {
+          "name": "Full buyout",
+          "seated": 50,
+          "standing": null,
+          "raw": "Private Room (50 max), Semi Private (35max), Full Buyout (200max)",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7898305,
+      "lng": -122.3909595,
+      "address": "Prospect, 300, Spear Street, Rincon Hill, Financial District, South of Market, San Francisco, California, 94105, United States",
+      "address_trust": "likely",
+      "label": "Prospect, 300, Spear Street, Rincon Hill, Financial District, South of Market, San Francisco, California, 94105, United States"
+    },
+    {
+      "name": "ROOH San Francisco",
+      "website_url": "https://www.roohrestaurants.com/sf-private-events",
+      "events_email": "events@roohsf.com",
+      "events_phone": null,
+      "capacity_raw": "40",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 40,
+          "standing": null,
+          "raw": "40",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7811883,
+      "lng": -122.3926454,
+      "address": "Rooh, 333, Brannan Street, South Beach, South of Market, San Francisco, California, 94017, United States",
+      "address_trust": "likely",
+      "label": "Rooh, 333, Brannan Street, South Beach, South of Market, San Francisco, California, 94017, United States"
+    },
+    {
+      "name": "Saluhall",
+      "website_url": "https://saluhallmarket.com/",
+      "events_email": "events@saluhallmarket.com",
+      "events_phone": null,
+      "capacity_raw": "Cookery Skola: 20 people (per class) Lagom Bar: 120 West Wing: 150 Sauna VIP Bar: 35 East Wing: 90 Private Dining Room: 30 Full Buyout: 850",
+      "rooms": [
+        {
+          "name": "Cookery Skola",
+          "seated": 20,
+          "standing": null,
+          "raw": "Cookery Skola: 20 people (per class) Lagom Bar: 120 West Wing: 150 Sauna VIP Bar: 35 East Wing: 90 Private Dining Room: 30 Full Buyout: 850",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7826617,
+      "lng": -122.4090908,
+      "address": "Saluhall, Stevenson Street, Union Square, Tenderloin, South of Market, San Francisco, California, 94103, United States",
+      "address_trust": "likely",
+      "label": "Saluhall, Stevenson Street, Union Square, Tenderloin, South of Market, San Francisco, California, 94103, United States"
+    },
+    {
+      "name": "Sam's Grill & Seafood Restaurant",
+      "website_url": "https://samsgrill-sf.com/",
+      "events_email": "saundra@samsgrillsf.com",
+      "events_phone": null,
+      "capacity_raw": "10 -100",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 10,
+          "standing": null,
+          "raw": "10 -100",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "San Francisco Italian Athletic Club",
+      "website_url": "https://www.sfiac.org/corporate-private-events",
+      "events_email": "events@sfiac.org",
+      "events_phone": null,
+      "capacity_raw": "Park View Room up to 60 seated. Grand Ballroom up to 250 seated.",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 60,
+          "standing": null,
+          "raw": "Park View Room up to 60 seated. Grand Ballroom up to 250 seated.",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Scoma's Restaurant San Francisco",
+      "website_url": "https://scomas.com/private-dining/",
+      "events_email": "candace@scomas.com",
+      "events_phone": null,
+      "capacity_raw": "The Bay Marin- standing 70, seated 80, The Gannon Room- seated 16, The Scalia Room- semi-private- 26, full room- 40, West Bar and Lounge- standing 50, The Venturi Room- seated 15, The Sports Room- semi-private 20, fully private 35, The Bayside (outdoors)- seated or standing, please inquire, A full buyout- please inquire",
+      "rooms": [
+        {
+          "name": "The Scalia Room- semi-private",
+          "seated": 26,
+          "standing": 26,
+          "raw": "The Bay Marin- standing 70, seated 80, The Gannon Room- seated 16, The Scalia Room- semi-private- 26, full room- 40, West Bar and Lounge- standing 50, The Venturi Room- seated 15, The Sports Room- semi-private 20, fully private 35, The Bayside (outdoors)- seated or standing, please inquire, A full buyout- please inquire",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.8089477,
+      "lng": -122.4184344,
+      "address": "Scoma's, 1965, Al Scoma Way, Fisherman's Wharf, North Beach, San Francisco, California, 94133, United States",
+      "address_trust": "likely",
+      "label": "Scoma's, 1965, Al Scoma Way, Fisherman's Wharf, North Beach, San Francisco, California, 94133, United States"
+    },
+    {
+      "name": "Scopo Divino",
+      "website_url": "https://www.scopodivino.com/events",
+      "events_email": "tim@scopodivino.com",
+      "events_phone": null,
+      "capacity_raw": "Inside Seated – 34, Inside Reception – 55, In+Out Reception – 80",
+      "rooms": [
+        {
+          "name": "Inside Seated",
+          "seated": 34,
+          "standing": 34,
+          "raw": "Inside Seated – 34, Inside Reception – 55, In+Out Reception – 80",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7881467,
+      "lng": -122.4407905,
+      "address": "Scopo Divino, 2800, California Street, Lower Pacific Heights, Pacific Heights, San Francisco, California, 94115, United States",
+      "address_trust": "likely",
+      "label": "Scopo Divino, 2800, California Street, Lower Pacific Heights, Pacific Heights, San Francisco, California, 94115, United States"
+    },
+    {
+      "name": "Shuggies",
+      "website_url": "https://www.shuggiespizza.com/",
+      "events_email": null,
+      "events_phone": null,
+      "capacity_raw": "Full buyout: Seated -63 indoors, 35 outdoors. Reception – up to 120 guests indoors & outdoors The Green Room: Seated – 33 guests. Reception – 45 guests. Cheetah Room: Seated – 20 guests. Reception – 35 guests",
+      "rooms": [
+        {
+          "name": "Seated",
+          "seated": 63,
+          "standing": 63,
+          "raw": "Full buyout: Seated -63 indoors, 35 outdoors. Reception – up to 120 guests indoors & outdoors The Green Room: Seated – 33 guests. Reception – 45 guests. Cheetah Room: Seated – 20 guests. Reception – 35 guests",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Starbelly",
+      "website_url": "http://starbellysf.com",
+      "events_email": "michaelaldridge@backofthehouseinc.com",
+      "events_phone": null,
+      "capacity_raw": "50",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 50,
+          "standing": null,
+          "raw": "50",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7641395,
+      "lng": -122.4325631,
+      "address": "Starbelly, 3583, 16th Street, Duboce Triangle, Castro District, Mission, San Francisco, California, 94114, United States",
+      "address_trust": "likely",
+      "label": "Starbelly, 3583, 16th Street, Duboce Triangle, Castro District, Mission, San Francisco, California, 94114, United States"
+    },
+    {
+      "name": "Terzo",
+      "website_url": "https://terzosf.com/private-dining/",
+      "events_email": "ava@niceventures.com",
+      "events_phone": null,
+      "capacity_raw": "Wine Room, 18 seated, or 25 standing. Full Restaurant Buyout available for up to 80",
+      "rooms": [
+        {
+          "name": "Full buyout",
+          "seated": 18,
+          "standing": 18,
+          "raw": "Wine Room, 18 seated, or 25 standing. Full Restaurant Buyout available for up to 80",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "The Barrel Room",
+      "website_url": "https://www.barrelroomsf.com/private-events",
+      "events_email": "sarah@barrelroomsf.com",
+      "events_phone": null,
+      "capacity_raw": "The Main Dining Room: 65 seated, 90 standing The Wine Room: Seated 26, 36 standing Circa 1905/The Underground Lounge: Seated up to 22, standing up to 50 The Cellar Room: Seated 14",
+      "rooms": [
+        {
+          "name": "The Main Dining Room",
+          "seated": 65,
+          "standing": 90,
+          "raw": "The Main Dining Room: 65 seated, 90 standing The Wine Room: Seated 26, 36 standing Circa 1905/The Underground Lounge: Seated up to 22, standing up to 50 The Cellar Room: Seated 14",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7941595,
+      "lng": -122.4015076,
+      "address": "The Barrel Room, 415, Sansome Street, Financial District, South of Market, San Francisco, California, 94111, United States",
+      "address_trust": "likely",
+      "label": "The Barrel Room, 415, Sansome Street, Financial District, South of Market, San Francisco, California, 94111, United States"
+    },
+    {
+      "name": "The City Club of San Francisco",
+      "website_url": "http://Cityclubsf.com",
+      "events_email": "brian@brihospitality.com",
+      "events_phone": null,
+      "capacity_raw": "Multiple space available for 2 – 700 guests",
+      "rooms": [
+        {
+          "name": "Multiple space available for 2",
+          "seated": 700,
+          "standing": null,
+          "raw": "Multiple space available for 2 – 700 guests",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7916887,
+      "lng": -122.4010301,
+      "address": "The City Club of San Francisco, Sansome Street, Transbay, Financial District, South of Market, San Francisco, California, 94104, United States",
+      "address_trust": "likely",
+      "label": "The City Club of San Francisco, Sansome Street, Transbay, Financial District, South of Market, San Francisco, California, 94104, United States"
+    },
+    {
+      "name": "The Civic Kitchen",
+      "website_url": "https://civickitchensf.com/?gad_source=1&amp;gad_campaignid=22310977321&amp;gbraid=0AAAAAoXU2NDGtxXV-jSfyVyO_x-desIFd&amp;gclid=CjwKCAiA_dDIBhB6EiwAvzc1cI_G_HHQkHcJVgXNC0ev4XAvdJ16zoaJKvLtZz6wq1dWUYG8sVOAkRoCJ-QQAvD_BwE",
+      "events_email": "events@civickitchensf.com",
+      "events_phone": null,
+      "capacity_raw": "groups from 5 to 60 guests for private cooking events that include a meal and beverages.",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 5,
+          "standing": null,
+          "raw": "groups from 5 to 60 guests for private cooking events that include a meal and beverages.",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7497324,
+      "lng": -122.418082,
+      "address": "The Civic Kitchen, 2961, Mission Street, Mission, San Francisco, California, 94110, United States",
+      "address_trust": "likely",
+      "label": "The Civic Kitchen, 2961, Mission Street, Mission, San Francisco, California, 94110, United States"
+    },
+    {
+      "name": "the front porch",
+      "website_url": "https://www.thefrontporchsf.com/",
+      "events_email": "thefrontporchsf@gmail.com",
+      "events_phone": null,
+      "capacity_raw": "70",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 70,
+          "standing": null,
+          "raw": "70",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7438727,
+      "lng": -122.4219927,
+      "address": "The Front Porch, 65, 29th Street, Mission, San Francisco, California, 94110, United States",
+      "address_trust": "likely",
+      "label": "The Front Porch, 65, 29th Street, Mission, San Francisco, California, 94110, United States"
+    },
+    {
+      "name": "The Grove Yerba Buena",
+      "website_url": "http://www.thegrovesf.com",
+      "events_email": "events@thegrovesf.com",
+      "events_phone": null,
+      "capacity_raw": "The Mezzanine (semi private -over looking the main dining room) seated capacity of 20 people / standing reception capacity 35 people. The Grove Bar seated capacity of 50 people / standing reception capacity 90 people. Main Dining Room seated capacity of 80 (including the mezzanine) / standing reception capacity 125 people (including the mezzanine). Main Dining Room and The Grove Bar seated capacity of 130 people / standing reception capacity 215 people The Patio on the corner of 3rd & Mission seated capacity 26 people /standing reception capacity of 50 people. Contact: events@thegrovesf.com",
+      "rooms": [
+        {
+          "name": "standing reception",
+          "seated": 35,
+          "standing": 35,
+          "raw": "The Mezzanine (semi private -over looking the main dining room) seated capacity of 20 people / standing reception capacity 35 people. The Grove Bar seated capacity of 50 people / standing reception capacity 90 people. Main Dining Room seated capacity of 80 (including the mezzanine) / standing reception capacity 125 people (including the mezzanine). Main Dining Room and The Grove Bar seated capacity of 130 people / standing reception capacity 215 people The Patio on the corner of 3rd & Mission seated capacity 26 people /standing reception capacity of 50 people. Contact: events@thegrovesf.com",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": 37.786522,
+      "lng": -122.4019726,
+      "address": "The Grove, 690, Mission Street, Transbay, Financial District, South of Market, San Francisco, California, 94105, United States",
+      "address_trust": "likely",
+      "label": "The Grove, 690, Mission Street, Transbay, Financial District, South of Market, San Francisco, California, 94105, United States"
+    },
+    {
+      "name": "The Luce Room at Bistro 888",
+      "website_url": "https://www.ihg.com/intercontinental/hotels/us/en/san-francisco/sfohb/hoteldetail",
+      "events_email": "theluceroom@ihg.com",
+      "events_phone": null,
+      "capacity_raw": "The Luce Room Private Dining Room- Up to 16 guests Semi-Private Communal Table- Up to 24 guests Full Buyout of The Luce Room- Up to 60 guests for seated meals or 100 for Reception Style Events The Living Room at Bistro 888- Up to 50 guests for Reception Style only events",
+      "rooms": [
+        {
+          "name": "The Luce Room Private Dining Room",
+          "seated": 16,
+          "standing": 16,
+          "raw": "The Luce Room Private Dining Room- Up to 16 guests Semi-Private Communal Table- Up to 24 guests Full Buyout of The Luce Room- Up to 60 guests for seated meals or 100 for Reception Style Events The Living Room at Bistro 888- Up to 50 guests for Reception Style only events",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "The Monk's Kettle",
+      "website_url": "http://monkskettle.com",
+      "events_email": "christian@monkskettle.com",
+      "events_phone": null,
+      "capacity_raw": "40 inside, 20 outside",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 40,
+          "standing": null,
+          "raw": "40 inside, 20 outside",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "The Socialite Kitchen",
+      "website_url": "http://www.thesocialitekitchen.com",
+      "events_email": "manager@thesocialitekitchen.com",
+      "events_phone": null,
+      "capacity_raw": "250",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 250,
+          "standing": null,
+          "raw": "250",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "The Vault Garden & Steakhouse",
+      "website_url": "https://www.hineighborsf.com/privatedining",
+      "events_email": "events@hineighborsf.com",
+      "events_phone": null,
+      "capacity_raw": "Steakhouse Private Dining Room = 24, Steakhouse Lounge =70, Full Buyout= 150, Secret Garden = 16, Garden Alcove = 30, Long Garden = 50, Garden Lounge = 25, Full Buyout = 200",
+      "rooms": [
+        {
+          "name": "Steakhouse Private Dining Room",
+          "seated": 24,
+          "standing": null,
+          "raw": "Steakhouse Private Dining Room = 24, Steakhouse Lounge =70, Full Buyout= 150, Secret Garden = 16, Garden Alcove = 30, Long Garden = 50, Garden Lounge = 25, Full Buyout = 200",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Tia Margarita",
+      "website_url": "http://tiamargarita-sf.com",
+      "events_email": "jenniemoreci@comcast.net",
+      "events_phone": null,
+      "capacity_raw": "38, 25",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 38,
+          "standing": null,
+          "raw": "38, 25",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7821808,
+      "lng": -122.4782848,
+      "address": "Tia Margarita, 300, 19th Avenue, Richmond District, San Francisco, California, 94121, United States",
+      "address_trust": "likely",
+      "label": "Tia Margarita, 300, 19th Avenue, Richmond District, San Francisco, California, 94121, United States"
+    },
+    {
+      "name": "TIYA",
+      "website_url": "https://www.tiyasf.com/",
+      "events_email": "hello@tiyasf.com",
+      "events_phone": null,
+      "capacity_raw": "45",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 45,
+          "standing": null,
+          "raw": "45",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7995453,
+      "lng": -122.4411938,
+      "address": "Tiya, 3213, Scott Street, Cow Hollow, Marina District, San Francisco, California, 94123, United States",
+      "address_trust": "likely",
+      "label": "Tiya, 3213, Scott Street, Cow Hollow, Marina District, San Francisco, California, 94123, United States"
+    },
+    {
+      "name": "Underdogs Cantina",
+      "website_url": "https://underdogscantina.com/reservations/",
+      "events_email": "nem@underdogscantina.com",
+      "events_phone": null,
+      "capacity_raw": "Arcade Room (30), Satellite Bar (60), Half Main Room & Arcade (100), Full Main Room & Arcade (200), Full Buyout (350)",
+      "rooms": [
+        {
+          "name": "Full buyout",
+          "seated": 30,
+          "standing": null,
+          "raw": "Arcade Room (30), Satellite Bar (60), Half Main Room & Arcade (100), Full Main Room & Arcade (200), Full Buyout (350)",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7794502,
+      "lng": -122.390513,
+      "address": "Underdogs Cantina, 128, King Street, South Beach, Mission Bay, South of Market, San Francisco, California, 94107, United States",
+      "address_trust": "likely",
+      "label": "Underdogs Cantina, 128, King Street, South Beach, Mission Bay, South of Market, San Francisco, California, 94107, United States"
+    },
+    {
+      "name": "Underdogs Next Door",
+      "website_url": "https://underdogscantina.com/",
+      "events_email": "nem@underdogscantina.com",
+      "events_phone": null,
+      "capacity_raw": "Full Buyout (450) Contac: nem@underdogscantina.com",
+      "rooms": [
+        {
+          "name": "Full buyout",
+          "seated": 450,
+          "standing": null,
+          "raw": "Full Buyout (450) Contac: nem@underdogscantina.com",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Underdogs Tres",
+      "website_url": "https://underdogstres.com/reservations/",
+      "events_email": "info@underdogstres.com",
+      "events_phone": null,
+      "capacity_raw": "Patio Buyout from 8 to 60 people",
+      "rooms": [
+        {
+          "name": "Full buyout",
+          "seated": 8,
+          "standing": null,
+          "raw": "Patio Buyout from 8 to 60 people",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7654241,
+      "lng": -122.466293,
+      "address": "Underdogs Tres, 1224, 9th Avenue, Inner Sunset, Richmond District, San Francisco, California, 94122, United States",
+      "address_trust": "likely",
+      "label": "Underdogs Tres, 1224, 9th Avenue, Inner Sunset, Richmond District, San Francisco, California, 94122, United States"
+    },
+    {
+      "name": "Uno Dos Tacos",
+      "website_url": "http://Unodostacos.com",
+      "events_email": "info@unodostacos.com",
+      "events_phone": null,
+      "capacity_raw": "Dining Room: 65, Patio: 90",
+      "rooms": [
+        {
+          "name": "Dining Room",
+          "seated": 65,
+          "standing": null,
+          "raw": "Dining Room: 65, Patio: 90",
+          "privacy": "outdoor"
+        }
+      ],
+      "lat": 37.7889448,
+      "lng": -122.3999644,
+      "address": "Uno Dos Tacos, 595, Market Street, Transbay, Financial District, South of Market, San Francisco, California, 94105, United States",
+      "address_trust": "likely",
+      "label": "Uno Dos Tacos, 595, Market Street, Transbay, Financial District, South of Market, San Francisco, California, 94105, United States"
+    },
+    {
+      "name": "Via Aurelia",
+      "website_url": "https://www.viaaureliasf.com/",
+      "events_email": "info@viaaurelia.com",
+      "events_phone": null,
+      "capacity_raw": "Pienza Room – 20 guests, Cortona Room – 40 guests, Florentina Room – 70 guests",
+      "rooms": [
+        {
+          "name": "Pienza Room",
+          "seated": 20,
+          "standing": null,
+          "raw": "Pienza Room – 20 guests, Cortona Room – 40 guests, Florentina Room – 70 guests",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Waterbar",
+      "website_url": "http://www.waterbarsf.com",
+      "events_email": "dhanna@waterbarsf.com",
+      "events_phone": null,
+      "capacity_raw": "Bridge Tower 60 seated or 75 standing, Looking Glass 24 seated or 45 standing",
+      "rooms": [
+        {
+          "name": "Bridge Tower",
+          "seated": 60,
+          "standing": 75,
+          "raw": "Bridge Tower 60 seated or 75 standing, Looking Glass 24 seated or 45 standing",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7905588,
+      "lng": -122.3891883,
+      "address": "Waterbar, The Embarcadero, Rincon Hill, Financial District, South of Market, San Francisco, California, 94105, United States",
+      "address_trust": "likely",
+      "label": "Waterbar, The Embarcadero, Rincon Hill, Financial District, South of Market, San Francisco, California, 94105, United States"
+    },
+    {
+      "name": "Wayfare Tavern",
+      "website_url": "https://www.wayfaretavern.com/overview/",
+      "events_email": "andrea@wayfaretavern.com",
+      "events_phone": null,
+      "capacity_raw": "Sequoia Room – 50 seated, 80 standing, Bartlett Room 50 Seated 65 Standing, Billiards Room – 14 people seated.",
+      "rooms": [
+        {
+          "name": "Sequoia Room",
+          "seated": 50,
+          "standing": 80,
+          "raw": "Sequoia Room – 50 seated, 80 standing, Bartlett Room 50 Seated 65 Standing, Billiards Room – 14 people seated.",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7940165,
+      "lng": -122.4023501,
+      "address": "Wayfare Tavern, 558, Sacramento Street, Financial District, South of Market, San Francisco, California, 94111, United States",
+      "address_trust": "likely",
+      "label": "Wayfare Tavern, 558, Sacramento Street, Financial District, South of Market, San Francisco, California, 94111, United States"
+    },
+    {
+      "name": "Wilder",
+      "website_url": "https://www.wildersfc.com/private-events",
+      "events_email": "lillian@proofpositivepartners.com",
+      "events_phone": null,
+      "capacity_raw": "Den – 25",
+      "rooms": [
+        {
+          "name": "Den",
+          "seated": 25,
+          "standing": null,
+          "raw": "Den – 25",
+          "privacy": "private"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "Ambiguous name — street collision, not trusted"
+    },
+    {
+      "name": "Wildseed Union",
+      "website_url": "http://wildseedsf.com",
+      "events_email": "michaelaldridge@backofthehouseinc.com",
+      "events_phone": null,
+      "capacity_raw": "44",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 44,
+          "standing": null,
+          "raw": "44",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.797596,
+      "lng": -122.432397,
+      "address": "Wildseed, 2000, Union Street, Cow Hollow, Pacific Heights, San Francisco, California, 94123, United States",
+      "address_trust": "likely",
+      "label": "Wildseed, 2000, Union Street, Cow Hollow, Pacific Heights, San Francisco, California, 94123, United States"
+    },
+    {
+      "name": "Wooden Spoon",
+      "website_url": "http://woodenspoonsf.com",
+      "events_email": "info@meadowevents.com",
+      "events_phone": null,
+      "capacity_raw": "60",
+      "rooms": [
+        {
+          "name": "Private dining",
+          "seated": 60,
+          "standing": null,
+          "raw": "60",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7666529,
+      "lng": -122.4303822,
+      "address": "Wooden Spoon, 2172, Market Street, Duboce Triangle, Castro District, Mission, San Francisco, California, 94114, United States",
+      "address_trust": "likely",
+      "label": "Wooden Spoon, 2172, Market Street, Duboce Triangle, Castro District, Mission, San Francisco, California, 94114, United States"
+    },
+    {
+      "name": "Superprime",
+      "website_url": "https://www.superprimesf.com",
+      "events_email": "events@superprimesf.com",
+      "events_phone": null,
+      "capacity_raw": "Private Dining – 16 guests seated / 25 standing // Restaurant Buyout – 50 seated / 120 standing",
+      "rooms": [
+        {
+          "name": "Private Dining",
+          "seated": 16,
+          "standing": 25,
+          "raw": "Private Dining – 16 guests seated / 25 standing",
+          "privacy": "private"
+        },
+        {
+          "name": "Restaurant Buyout",
+          "seated": 50,
+          "standing": 120,
+          "raw": "Restaurant Buyout – 50 seated / 120 standing",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "address": null,
+      "address_trust": "unresolved",
+      "label": "no nominatim hit in SF bbox"
+    },
+    {
+      "name": "Teakwood by Burma Love",
+      "website_url": null,
+      "events_email": "events@burmainc.com",
+      "events_phone": null,
+      "capacity_raw": "Indoor private dining – 25 people",
+      "rooms": [
+        {
+          "name": "Indoor private dining",
+          "seated": 25,
+          "standing": null,
+          "raw": "Indoor private dining – 25 people",
+          "privacy": "private"
+        }
+      ],
+      "lat": 37.7777224,
+      "lng": -122.423014,
+      "address": "Teakwood by Burma Love, 399, Grove Street, Civic Center, Tenderloin, Mission, San Francisco, California, 94102, United States",
+      "address_trust": "likely",
+      "label": "Teakwood by Burma Love, 399, Grove Street, Civic Center, Tenderloin, Mission, San Francisco, California, 94102, United States"
+    },
+    {
+      "name": "The Wild",
+      "website_url": null,
+      "events_email": "benlee@thewildsf.com",
+      "events_phone": null,
+      "capacity_raw": "Private Dining – 12 guests // Restaurant Buyout – 30 seated / 50 standing",
+      "rooms": [
+        {
+          "name": "Private Dining",
+          "seated": 12,
+          "standing": null,
+          "raw": "Private Dining – 12 guests",
+          "privacy": "private"
+        },
+        {
+          "name": "Restaurant Buyout",
+          "seated": 30,
+          "standing": 50,
+          "raw": "Restaurant Buyout – 30 seated / 50 standing",
+          "privacy": "buyout"
+        }
+      ],
+      "lat": 37.7927132,
+      "lng": -122.4000243,
+      "address": "The Wild Fox, 123, Battery Street, Transbay, Financial District, South of Market, San Francisco, California, 94111, United States",
+      "address_trust": "likely",
+      "label": "The Wild Fox, 123, Battery Street, Transbay, Financial District, South of Market, San Francisco, California, 94111, United States"
+    }
+  ]
+}

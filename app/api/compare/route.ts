@@ -3,10 +3,18 @@ import { CATALOG, getSpace } from "@/data/catalog";
 import { rankSearch } from "@/lib/ranking";
 import { walkMinutesFor } from "@/data/walk-minutes";
 import { SCENARIOS } from "@/lib/scenarios";
-import type { CompareRequest } from "@/lib/types";
+import type { CompareRequest, EventFormat, CommuteMode } from "@/lib/types";
+
+type CompareBody = CompareRequest & {
+  origin?: { lat?: number; lng?: number; address?: string };
+  headcount?: number;
+  format?: EventFormat;
+  mode?: CommuteMode;
+  max_commute_minutes?: number;
+};
 
 export async function POST(req: Request) {
-  const body = (await req.json()) as CompareRequest;
+  const body = (await req.json()) as CompareBody;
   const ids = body.space_ids ?? [];
   if (ids.length < 2 || ids.length > 4) {
     return NextResponse.json({ error: "Compare 2–4 spaces" }, { status: 400 });
@@ -22,25 +30,27 @@ export async function POST(req: Request) {
     claims: CATALOG.claims.filter((c) => venueIds.has(c.venue_id)),
     tags: CATALOG.tags,
   };
+  const fallback = SCENARIOS["expo-30"];
   const origin = {
-    lat: SCENARIOS["expo-30"].origin.lat!,
-    lng: SCENARIOS["expo-30"].origin.lng!,
-    label: SCENARIOS["expo-30"].origin.address!,
+    lat: body.origin?.lat ?? fallback.origin.lat!,
+    lng: body.origin?.lng ?? fallback.origin.lng!,
+    label: body.origin?.address ?? fallback.origin.address!,
   };
   const ranked = rankSearch(
     {
       origin,
-      headcount: 30,
-      format: "seated",
-      max_commute_minutes: 30,
-      mode: "walk",
+      headcount: body.headcount ?? 30,
+      format: body.format ?? "seated",
+      max_commute_minutes: body.max_commute_minutes ?? 30,
+      mode: body.mode ?? "walk",
     },
     catalog,
     origin,
     { walkMinutesFor: (venueId) => walkMinutesFor(origin, venueId) },
   );
   const wanted = new Set(ids);
+  const byId = new Map(ranked.results.map((r) => [r.space.id, r]));
   return NextResponse.json({
-    candidates: ranked.results.filter((r) => wanted.has(r.space.id)),
+    candidates: ids.map((id) => byId.get(id)).filter(Boolean),
   });
 }

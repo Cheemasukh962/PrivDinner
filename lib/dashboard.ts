@@ -1,6 +1,6 @@
 /** Live dashboard helpers. Realtime is optional; in-memory store works for the demo. */
 
-export const DASHBOARD_TABS = ["brief", "results", "log"] as const;
+export const DASHBOARD_TABS = ["overview", "brief", "results", "log"] as const;
 
 export function briefSlots(brief: {
   origin?: { address?: string };
@@ -10,6 +10,7 @@ export function briefSlots(brief: {
   mode?: string;
   q?: string;
   date?: string;
+  planner_email?: string;
 }) {
   return {
     where: brief.origin?.address ?? null,
@@ -21,5 +22,6 @@ export function briefSlots(brief: {
         : null,
     cuisineVibe: brief.q ?? null,
     date: brief.date ?? null,
+    email: brief.planner_email ?? null,
   };
 }

@@ -1,4 +1,4 @@
-import { formatMinutes, rejectLabel, trustLabel } from "@/lib/format";
+import { formatMinutes, formatPrice, rejectLabel, trustLabel } from "@/lib/format";
 import type { RankedCandidate, RejectedCandidate, TrustLevel } from "@/lib/types";
 
 export type ResultCardModel = {
@@ -7,10 +7,13 @@ export type ResultCardModel = {
   spaceId: string;
   venueName: string;
   place: string;
+  address: string | null;
   commuteChip: string;
   trustLevel: TrustLevel;
   trustCopy: string;
   fitLine: string;
+  priceChip: string;
+  contact: string | null;
   selectedOnCall: boolean;
 };
 
@@ -51,10 +54,13 @@ export function toCard(
     spaceId: candidate.space.id,
     venueName: candidate.venue.name,
     place,
+    address: candidate.venue.address,
     commuteChip: formatMinutes(candidate.commute.duration_minutes, candidate.commute.mode),
     trustLevel: candidate.trust_label,
     trustCopy: trustLabel(candidate.trust_label, candidate.capacity.self_contradicted),
     fitLine,
+    priceChip: formatPrice(candidate.price.amount, candidate.price.currency),
+    contact: candidate.venue.events_phone ?? candidate.venue.events_email,
     selectedOnCall: chosenSpaceId === candidate.space.id,
   };
 }

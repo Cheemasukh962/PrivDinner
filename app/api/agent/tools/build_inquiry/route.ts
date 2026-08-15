@@ -1,14 +1,8 @@
 import { NextResponse } from "next/server";
-import { getSpace, getVenue } from "@/data/catalog";
-import { buildInquiry } from "@/lib/inquiry";
-import type { InquiryRequest } from "@/lib/types";
+import { runAgentTool } from "@/lib/agent-tools";
 
 export async function POST(req: Request) {
-  const body = (await req.json()) as InquiryRequest;
-  const space = getSpace(body.space_id);
-  const venue = space ? getVenue(space.venue_id) : null;
-  if (!space || !venue) {
-    return NextResponse.json({ error: "unknown space" }, { status: 404 });
-  }
-  return NextResponse.json(buildInquiry(body, venue, space));
+  const body = (await req.json()) as Record<string, unknown>;
+  const sessionId = typeof body.session_id === "string" ? body.session_id : undefined;
+  return NextResponse.json(await runAgentTool("build_inquiry", sessionId, body));
 }

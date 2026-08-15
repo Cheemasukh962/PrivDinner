@@ -1,14 +1,19 @@
 {
-  "venue_count": 65,
-  "space_count": 104,
-  "claim_count": 65,
+  "venue_count": 179,
+  "space_count": 231,
+  "claim_count": 228,
   "closed_count": 5,
-  "unresolved_address_count": 3,
+  "unresolved_address_count": 43,
   "flags": [
     {
       "id": "s-cp-buyout",
       "rule": "buyout_lt_largest_room",
       "detail": "buyout 95 < The Salon 100"
+    },
+    {
+      "id": "s-ggra-e-o-kitchen-and-bar-5",
+      "rule": "buyout_lt_largest_room",
+      "detail": "buyout 55 < FULL MEZZANINE- up to 150"
     }
   ]
 }

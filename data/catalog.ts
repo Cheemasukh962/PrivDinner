@@ -1,10 +1,16 @@
 import type { Catalog } from "@/lib/ranking";
+import { ggraCluster } from "./ggra";
 import { expoCluster } from "./venues-expo";
 import { nycCluster } from "./venues-nyc";
 import { sfCluster } from "./venues-sf";
 import { waikikiCluster } from "./venues-waikiki";
 
-const clusters = [expoCluster, sfCluster, nycCluster, waikikiCluster];
+const hand = [expoCluster, sfCluster, nycCluster, waikikiCluster];
+const existingNames = new Set(
+  hand.flatMap((c) => c.venues.map((v) => v.name.toLowerCase().replace(/['’]/g, "'"))),
+);
+const ggra = ggraCluster(existingNames);
+const clusters = [...hand, ggra];
 
 export const CATALOG: Catalog = {
   venues: clusters.flatMap((c) => c.venues),
@@ -32,6 +38,7 @@ export const CATALOG: Catalog = {
     "v-hilton-hv": ["resort", "waikiki"],
     "v-prince-waikiki": ["resort", "waikiki"],
     "v-halekulani": ["resort", "waikiki"],
+    ...ggra.tags,
   },
 };
 

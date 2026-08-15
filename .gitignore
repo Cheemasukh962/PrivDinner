@@ -37,6 +37,9 @@ yarn-error.log*
 
 # local research scratch
 walkcalc.py
+.data/
+data/ggra-raw.html
+data/ggra-geocode-cache.json
 
 # vercel
 .vercel

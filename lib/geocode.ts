@@ -29,6 +29,44 @@ const PLACES: { keys: string[]; lat: number; lng: number; label: string }[] = [
   },
 ];
 
+export async function geocodeQueryAsync(
+  query: string,
+  focus?: Origin,
+): Promise<GeocodeResponse | null> {
+  const local = geocodeQuery(query, focus);
+  if (local) return local;
+  return geocodeGoogle(query, focus);
+}
+
+async function geocodeGoogle(query: string, focus?: Origin): Promise<GeocodeResponse | null> {
+  const key = process.env.GOOGLE_MAPS_API_KEY;
+  if (!key || !query.trim()) return null;
+  const url = new URL("https://maps.googleapis.com/maps/api/geocode/json");
+  url.searchParams.set("address", query.trim());
+  url.searchParams.set("key", key);
+  if (focus?.lat != null && focus.lng != null) {
+    url.searchParams.set("bounds", `${focus.lat - 0.3},${focus.lng - 0.3}|${focus.lat + 0.3},${focus.lng + 0.3}`);
+  }
+  try {
+    const res = await fetch(url);
+    if (!res.ok) return null;
+    const json = (await res.json()) as {
+      status: string;
+      results?: { formatted_address: string; geometry: { location: { lat: number; lng: number } } }[];
+    };
+    const hit = json.results?.[0];
+    if (json.status !== "OK" || !hit) return null;
+    return {
+      lat: hit.geometry.location.lat,
+      lng: hit.geometry.location.lng,
+      label: hit.formatted_address,
+      confidence: 0.8,
+    };
+  } catch {
+    return null;
+  }
+}
+
 export function geocodeQuery(query: string, _focus?: Origin): GeocodeResponse | null {
   const q = query.trim().toLowerCase();
   if (!q) return null;
