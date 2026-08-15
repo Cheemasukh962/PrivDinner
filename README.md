@@ -24,6 +24,64 @@ Every capacity and price is a **claim** with a trust label: `verified`, `likely`
 
 ---
 
+## How it works (backend, data, ranking)
+
+This is not a booking engine. The backend is a research pipeline: pin + headcount + seated/reception + walk cap in, ranked rooms with reasons out. Nothing is ever marked booked.
+
+### Where the rooms come from
+
+Two layers, both in `data/` — search does **not** read restaurant rows from Supabase.
+
+1. **Hand-researched clusters** for the demo pins: Times Square, Salesforce Tower / FiDi, Waikiki, and YC Dogpatch (`venues-nyc.ts`, `venues-sf.ts`, `venues-waikiki.ts`, `venues-expo.ts`). Sources are venue events pages, OpenTable, Tagvenue, and similar. Closed restaurants stay in the catalog on purpose (Sardi’s, etc.) so an aggregator listing cannot quietly bring them back.
+2. **Golden Gate Restaurant Association ingest** for broader SF coverage (`data/ggra.ts`, `npm run ingest-ggra`). Hand-seeded names win if both exist.
+
+Conflicts are stored as **two claims**, never averaged. If the venue site says 150 and Cvent says 250, the venue page shows both.
+
+### A claim, not a venue
+
+The unit of truth is a **claim**: a number, a source, a URL, and a retrieved date. Sources are not equal:
+
+| Trusted for that field | Not trusted for that field |
+|---|---|
+| Venue’s own site, GGRA, OpenTable, Tagvenue, a phone transcript | Cvent “max” (theater, not reception), Vendry “seated” (often theater relabeled), Wikipedia |
+
+- Two trusted sources agree → **verified**
+- One good source, no fight → **likely**
+- Missing, inferred, or they disagree → **needs a call**
+
+Phone confirmation always wins. A venue that disagrees with itself cannot become verified until a call. Capacity trust and price trust are independent. Unpublished price is “Needs a call,” never a fake `$$$`.
+
+### How ranking works
+
+`POST /api/search` → `lib/search.ts` → `lib/ranking.ts`.
+
+**Hard filters first** (rejected rows keep a reason you can open in the UI):
+
+1. Closed
+2. Eligibility restriction (e.g. Hale Koa)
+3. Wrong format (standing-only vs seated dinner)
+4. Walk/drive over the limit (walk is the default; never assumed drive)
+5. Room too small for headcount (seated uses seated cap, reception uses standing)
+6. Service-format cap (e.g. Dos Caminos plated max 30)
+
+**Then score the survivors:**
+
+| Weight | Signal |
+|---|---|
+| 30% | Capacity fit (not too tight, not a warehouse buyout for 30 people) |
+| 25% | Evidence trust |
+| 20% | Commute (researched walk minutes when we have them; else distance) |
+| 15% | Corporate readiness (AV, screen, private entrance, events email/phone) |
+| 10% | Price defensibility |
+
+That is why **30 people at 560 20th St** surfaces Ungrafted / Piccino, and **200 at the same pin** flips to Pier 70 / Building 12 / Midway. Same engine, different constraints.
+
+### What sits on top
+
+Next.js API routes for search, venue, compare, and inquiry. Twin is dashboard voice (Deepgram), not a phone call: Intake → Verify → Relay, then a hold email (Resend). Supabase stores live **session** rows for the dashboard. The restaurant catalog stays in the repo so ranking is deterministic for the demo.
+
+---
+
 ## Run it
 
 ```bash
@@ -107,6 +165,8 @@ To send to other addresses: verify a domain in Resend, set `RESEND_FROM` to that
 
 ## Ranking the product must prove
 
+Same engine as [How ranking works](#how-ranking-works). `npm run verify` checks these tops; `npm run validate` flags catalog quality (conflicts, implausible capacities).
+
 | Scenario | Expected top |
 |---|---|
 | Times Square · 50 seated · 20 min | Bond 45 / Blue Fin / Del Frisco’s / Gallaghers. Dos Caminos ruled out (plated max 30). Sardi’s / Ruth’s Chris / Casa Nonna shown as **closed**. |
@@ -119,8 +179,6 @@ To send to other addresses: verify a domain in Resend, set `RESEND_FROM` to that
 npm run verify     # scenario ranking checks
 npm run validate   # catalog quality (conflicts, implausible capacities)
 ```
-
-Hard filters, in order: closed, eligibility restriction, format vs seated/standing, commute over limit, room too small, service-format limits. Then score: capacity fit 30%, evidence trust 25%, commute 20%, corporate readiness 15%, price defensibility 10%. Rejected candidates come back with a reason.
 
 ---
 
