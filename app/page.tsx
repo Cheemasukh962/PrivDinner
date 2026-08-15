@@ -16,6 +16,22 @@ const CHIPS: { id: ScenarioId; label: string; tint: string }[] = [
   { id: "expo-200", label: "SF afterparty · 200 · 15 min walk", tint: "chip-dusk" },
 ];
 
+async function readJson<T>(res: Response): Promise<T> {
+  const text = await res.text();
+  if (!text) {
+    throw new Error(
+      res.status >= 500
+        ? `Server error ${res.status}. Search chips should work after redeploy; Talk on Vercel still needs a long-lived server — use localhost for voice.`
+        : "Empty response from the server.",
+    );
+  }
+  try {
+    return JSON.parse(text) as T;
+  } catch {
+    throw new Error(`Server returned non-JSON (${res.status}).`);
+  }
+}
+
 export default function HomePage() {
   const router = useRouter();
   const [origin, setOrigin] = useState("");
@@ -37,7 +53,7 @@ export default function HomePage() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
       });
-      const json = (await res.json()) as SearchResponse & { error?: string };
+      const json = await readJson<SearchResponse & { error?: string }>(res);
       if (!res.ok) throw new Error(json.error ?? "Search failed");
       sessionStorage.setItem("pdf_search_results", JSON.stringify(json));
       router.push("/results");
@@ -56,7 +72,7 @@ export default function HomePage() {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ query: origin }),
     });
-    const place = await geo.json();
+    const place = await readJson<{ error?: string; label?: string; lat?: number; lng?: number }>(geo);
     if (!geo.ok) {
       setError(place.error ?? "Could not geocode that address. Try a scenario chip.");
       return;
@@ -82,7 +98,12 @@ export default function HomePage() {
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ query: origin }),
         });
-        const place = await geo.json();
+        const place = await readJson<{
+          error?: string;
+          label?: string;
+          lat?: number;
+          lng?: number;
+        }>(geo);
         if (geo.ok) {
           brief = {
             origin: { address: place.label, lat: place.lat, lng: place.lng },
@@ -103,7 +124,7 @@ export default function HomePage() {
           brief,
         }),
       });
-      const json = await res.json();
+      const json = await readJson<{ error?: string; session_id?: string }>(res);
       if (!res.ok) throw new Error(json.error ?? "Could not start session");
       router.push(`/live/${json.session_id}`);
     } catch (e) {

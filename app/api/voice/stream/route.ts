@@ -12,13 +12,21 @@ export async function GET(req: Request) {
   const encoder = new TextEncoder();
   const stream = new ReadableStream({
     start(controller) {
+      let open = true;
       const send = (event: unknown) => {
-        controller.enqueue(encoder.encode(`data: ${JSON.stringify(event)}\n\n`));
+        if (!open) return;
+        try {
+          controller.enqueue(encoder.encode(`data: ${JSON.stringify(event)}\n\n`));
+        } catch {
+          open = false;
+        }
       };
       send({ type: "state", state: voiceProxyState(sessionId) });
       const unsub = subscribeVoice(sessionId, send);
       const keep = setInterval(() => send({ type: "ping" }), 15_000);
       const close = () => {
+        if (!open) return;
+        open = false;
         clearInterval(keep);
         unsub();
         try {

@@ -74,6 +74,7 @@ export function VoiceDock({
   function playChunk(b64: string) {
     const ctx = playRef.current;
     if (!ctx) return;
+    if (ctx.state === "suspended") void ctx.resume();
     const raw = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
     const aligned = raw.byteOffset % 2 === 0 ? raw : raw.slice();
     const view = new Int16Array(aligned.buffer, aligned.byteOffset, Math.floor(aligned.byteLength / 2));
@@ -123,13 +124,17 @@ export function VoiceDock({
       audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
     });
     streamRef.current = stream;
-    const capture = new AudioContext();
+    const capture = captureRef.current ?? new AudioContext();
     captureRef.current = capture;
-    playRef.current = playRef.current ?? new AudioContext({ sampleRate: 24_000 });
+    if (capture.state === "suspended") await capture.resume();
+    const play = playRef.current ?? new AudioContext({ sampleRate: 24_000 });
+    playRef.current = play;
+    if (play.state === "suspended") await play.resume();
     const source = capture.createMediaStreamSource(stream);
     const processor = capture.createScriptProcessor(4096, 1, 1);
     processorRef.current = processor;
     processor.onaudioprocess = (event) => {
+      if (!liveRef.current) return;
       const down = downsample(event.inputBuffer.getChannelData(0), capture.sampleRate, 16_000);
       const pcm = floatTo16(down);
       void fetch("/api/voice/audio", {
@@ -243,8 +248,11 @@ export function VoiceDock({
         await hangUp();
         return;
       }
-      await connectPersona(persona);
+      const play = playRef.current ?? new AudioContext({ sampleRate: 24_000 });
+      playRef.current = play;
+      if (play.state === "suspended") await play.resume();
       await startMic();
+      await connectPersona(persona);
       setLive(true);
       setMode(persona === "intake" ? "say yo Twin" : "listening");
       onRefresh();

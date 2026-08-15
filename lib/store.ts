@@ -68,6 +68,11 @@ export function getSession(sessionId: string): StoredSession | null {
   return sessions.get(sessionId) ?? null;
 }
 
+export function cacheSession(session: StoredSession): StoredSession {
+  sessions.set(session.id, session);
+  return session;
+}
+
 export function resetSession(sessionId: string): StoredSession | null {
   const session = sessions.get(sessionId);
   if (!session) return null;

@@ -55,3 +55,39 @@ export async function mirrorSessionToSupabase(session: MirrorSession) {
     if (error) console.warn("supabase agent_events mirror failed", error.message);
   }
 }
+
+export async function loadSessionFromSupabase(sessionId: string) {
+  if (!supabaseConfigured() || !isUuid(sessionId)) return null;
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!url || !key) return null;
+  const sb = createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } });
+  const { data: row, error } = await sb.from("sessions").select("*").eq("id", sessionId).maybeSingle();
+  if (error || !row) return null;
+  const { data: events } = await sb
+    .from("agent_events")
+    .select("*")
+    .eq("session_id", sessionId)
+    .order("occurred_at", { ascending: true });
+  const brief = (row.brief ?? {}) as Record<string, unknown>;
+  return {
+    id: row.id as string,
+    status: row.status as string,
+    planner_phone: (row.planner_phone as string | null) ?? null,
+    venue_phone: (row.venue_phone as string | null) ?? null,
+    brief,
+    chosen_space_id: (typeof brief.chosen_space_id === "string" ? brief.chosen_space_id : null) as string | null,
+    created_at: row.created_at as string,
+    updated_at: row.updated_at as string,
+    last_search: null,
+    calls: [],
+    call_events: [],
+    agent_events: (events ?? []).map((e) => ({
+      id: e.id as string,
+      session_id: e.session_id as string,
+      kind: e.kind as string,
+      payload: (e.payload ?? {}) as Record<string, unknown>,
+      occurred_at: e.occurred_at as string,
+    })),
+  };
+}

@@ -1,7 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 
-const dir = join(process.cwd(), ".data");
+const dir = process.env.VERCEL ? join("/tmp", "pdf-sessions") : join(process.cwd(), ".data");
 const file = join(dir, "sessions.json");
 
 export function loadPersistedSessions(): unknown[] {
@@ -14,8 +14,15 @@ export function loadPersistedSessions(): unknown[] {
 }
 
 export function savePersistedSessions(sessions: unknown[]) {
-  mkdirSync(dir, { recursive: true });
-  writeFileSync(file, JSON.stringify(sessions, null, 2));
+  try {
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(file, JSON.stringify(sessions, null, 2));
+  } catch (error) {
+    console.warn(
+      "session file persist skipped",
+      error instanceof Error ? error.message : error,
+    );
+  }
 }
 
 export function supabaseConfigured() {
